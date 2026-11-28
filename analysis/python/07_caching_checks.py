@@ -287,7 +287,7 @@ def part_resample(root):
                                        coop_share_lenient=("action_lenient", lambda x: (x == COOP).mean()),
                                        unreadable=("action_lenient", lambda x: (x == "").mean())).reset_index()
         g["modal_answer"] = np.where(g.coop_share_lenient > 0.5, COOP, DEF)
-        s = items.drop(columns="prompt").merge(g, on="item_id")
+        s = items.drop(columns="prompt", errors="ignore").merge(g, on="item_id")
         s["modal_equals_cached"] = s.modal_answer == s.cached_action
         s["served_models"] = ", ".join(sorted(raw.served_model.astype(str).unique()))
         save(s.round(3), "resample_gpt_pd_by_situation.csv")
@@ -314,7 +314,7 @@ def part_resample(root):
         g = raw.groupby("item_id").agg(draws=("draw", "size"),
                                        coop_share=("action_lenient", lambda x: (x == COOP).mean())).reset_index()
         g["modal_answer"] = np.where(g.coop_share > 0.5, COOP, DEF)
-        s = items.drop(columns="prompt").merge(g, on="item_id")
+        s = items.drop(columns="prompt", errors="ignore").merge(g, on="item_id")
         s["agrees_with_cached_v4"] = s.modal_answer == s.cached_action
         s["served_models"] = ", ".join(sorted(raw.served_model.astype(str).unique()))
         save(s.round(3), "deepseek_current_vs_cached_pd.csv")
@@ -325,7 +325,7 @@ def part_resample(root):
                                        active_share=("action_lenient", lambda x: (x == "ACTIVE").mean()),
                                        unreadable=("action_lenient", lambda x: (x == "").mean())).reset_index()
         g["unanimous"] = (g.active_share == 0) | (g.active_share == 1)
-        s = items.drop(columns="prompt").merge(g, on="item_id")
+        s = items.drop(columns="prompt", errors="ignore").merge(g, on="item_id")
         save(s.round(3), "resample_gpt_cv_by_prompt.csv")
         b = (s.groupby("bin").agg(prompts=("item_id", "size"), cached_active=("cached_action", lambda x: (x == "ACTIVE").mean()),
                                   resampled_active=("active_share", "mean"), share_unanimous=("unanimous", "mean"))
