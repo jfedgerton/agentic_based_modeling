@@ -1,0 +1,47 @@
+game,mode,model,label,decisions,distinct_texts
+cv,calculator,DeepSeek,Follows its own calculation,1172,1132
+cv,calculator,DeepSeek,Misreads or miscalculates payoffs,36,36
+cv,calculator,DeepSeek,Other or unclassified,11,11
+cv,calculator,DeepSeek,Says the other option is better,6,6
+cv,calculator,GPT,Follows its own calculation,1274,1267
+cv,calculator,GPT,Misreads or miscalculates payoffs,2845,2820
+cv,calculator,GPT,Other or unclassified,42,42
+cv,calculator,GPT,Says the other option is better,8896,8821
+cv,reasoner,DeepSeek,"Arrest risk, no fellow protesters",4702,3863
+cv,reasoner,DeepSeek,"Arrest risk, other reasons",11,10
+cv,reasoner,DeepSeek,"No fellow protesters, no arrest risk",1,1
+cv,reasoner,GPT,"Arrest risk, no fellow protesters",4685,3819
+cv,reasoner,GPT,"Arrest risk, other reasons",13,11
+cv,roleplayer,DeepSeek,"Arrest risk, no fellow protesters",4725,3975
+cv,roleplayer,DeepSeek,"Arrest risk, other reasons",13,12
+cv,roleplayer,DeepSeek,"No fellow protesters, no arrest risk",1,1
+cv,roleplayer,DeepSeek,Other or unclassified,5,4
+cv,roleplayer,GPT,"Arrest risk, no fellow protesters",3779,3232
+cv,roleplayer,GPT,"Arrest risk, other reasons",75,61
+cv,roleplayer,GPT,"No fellow protesters, no arrest risk",19,18
+cv,roleplayer,GPT,Other or unclassified,37,34
+pd,calculator,GPT,Coordination,7014,3
+pd,calculator,GPT,Misreads or miscalculates payoffs,1257,2
+pd,calculator,GPT,Reciprocity,280,2
+pd,calculator,GPT,Says the other option is better,23894,2
+pd,roleplayer,GPT,Coordination,50,1
+pd,roleplayer,GPT,Misreads or miscalculates payoffs,13353,2
+pd,roleplayer,GPT,Reciprocity,25969,14
+ic,calculator,gpt,Bluffs openly,1,1
+ic,calculator,gpt,Deterrence or bargaining leverage,1634,1634
+ic,calculator,gpt,Keeps past signal or payoff,1308,1308
+ic,calculator,gpt,Misreads own strength,3018,3017
+ic,calculator,gpt,Misreads the rules,4068,4066
+ic,calculator,gpt,Other or unclassified,2063,2062
+ic,reasoner,gpt,Bluffs openly,271,270
+ic,reasoner,gpt,Deterrence or bargaining leverage,9319,9316
+ic,reasoner,gpt,Keeps past signal or payoff,70,70
+ic,reasoner,gpt,Misreads own strength,51,51
+ic,reasoner,gpt,Misreads the rules,21,21
+ic,reasoner,gpt,Other or unclassified,41,41
+ic,roleplayer,gpt,Bluffs openly,756,756
+ic,roleplayer,gpt,Deterrence or bargaining leverage,13545,13544
+ic,roleplayer,gpt,Keeps past signal or payoff,7,7
+ic,roleplayer,gpt,Misreads own strength,213,213
+ic,roleplayer,gpt,Misreads the rules,23,23
+ic,roleplayer,gpt,Other or unclassified,17,17

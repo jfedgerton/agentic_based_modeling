@@ -1,0 +1,56 @@
+\begin{table}[H]
+\centering
+\caption{\textbf{Prisoner's dilemma with fresh draws instead of cached answers.} The archived runs cached one response per distinct prompt, so every agent in the same situation (own last action, number of cooperating neighbors, best neighbor's action, own payoff) received the same answer. We re-queried every situation without the cache and replayed each arm's five seeds on the archived grid code. Cooperation is the mean share of cooperators in steps 51--100. \emph{Cached} replays the archived answers and reproduces the archived runs exactly. \emph{Modal} uses each situation's most common fresh answer. \emph{Fresh draws} draws every decision from the situation's fresh cooperation rate (four runs per seed, range across the 20 runs in brackets). GPT draws came from gpt-5.4-mini-2026-03-17, 100 per situation, at the default temperature as in the archived runs. DeepSeek draws came from deepseek-flash (the model DeepSeek now serves under the archived model name deepseek-v4-flash), 10 per situation, at temperature 0 as in the archived runs; 5.6\% of draws gave no readable answer and are excluded. Values are in \texttt{analysis/derived/caching/resample\_*\_pd\_replay.csv}.}
+\label{tab:resample-pd}
+\small
+\begin{tabular}{llrrrrl}
+\hline
+ & & & Modal answer & \multicolumn{3}{c}{Cooperation, steps 51--100} \\
+Model & Framing & Situations & differs from cached & Cached & Modal & Fresh draws \\
+\hline
+GPT & Calculator & 26 & 5 & 0.324 & 0.000 & 0.083 [0.081, 0.086] \\
+GPT & Reasoner & 20 & 2 & 0.000 & 0.000 & 0.000 [0.000, 0.000] \\
+GPT & Role-player & 28 & 5 & 0.394 & 0.000 & 0.178 [0.174, 0.182] \\
+DeepSeek & Calculator & 19 & 2 & 0.000 & 0.000 & 0.000 [0.000, 0.000] \\
+DeepSeek & Reasoner & 20 & 2 & 0.000 & 0.000 & 0.000 [0.000, 0.000] \\
+DeepSeek & Role-player & 20 & 1 & 0.000 & 0.000 & 0.000 [0.000, 0.000] \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Civil violence calculator agents (GPT) with fresh draws.} We drew 25 archived prompts at random (seed 123) from each 0.05 interval of net incentive (grievance minus risk aversion times arrest probability) among steps 51--100 of the five calculator runs, and queried each prompt 10 times without the cache (gpt-5.4-mini-2026-03-17, default temperature). \emph{Cached} is the share of sampled prompts whose archived answer was active. \emph{Fresh} is the share of fresh draws that were active. \emph{Unanimous} is the share of prompts whose fresh draws all gave the same answer. Overall, 0.288 of cached and 0.297 of fresh answers were active. Values are in \texttt{analysis/derived/caching/resample\_gpt\_cv\_by\_bin.csv}.}
+\label{tab:resample-cv}
+\small
+\begin{tabular}{lrrrr}
+\hline
+Net incentive & Prompts & Cached active & Fresh active & Unanimous \\
+\hline
+$[-1.00, -0.95)$ & 25 & 0.04 & 0.04 & 0.64 \\
+$[-0.95, -0.90)$ & 25 & 0.04 & 0.07 & 0.52 \\
+$[-0.90, -0.85)$ & 25 & 0.12 & 0.07 & 0.44 \\
+$[-0.85, -0.80)$ & 25 & 0.08 & 0.09 & 0.36 \\
+$[-0.80, -0.75)$ & 25 & 0.04 & 0.06 & 0.56 \\
+$[-0.75, -0.70)$ & 25 & 0.12 & 0.11 & 0.44 \\
+$[-0.70, -0.65)$ & 25 & 0.08 & 0.11 & 0.48 \\
+$[-0.65, -0.60)$ & 25 & 0.24 & 0.18 & 0.16 \\
+$[-0.60, -0.55)$ & 25 & 0.12 & 0.15 & 0.36 \\
+$[-0.55, -0.50)$ & 25 & 0.24 & 0.14 & 0.40 \\
+$[-0.50, -0.45)$ & 25 & 0.12 & 0.14 & 0.40 \\
+$[-0.45, -0.40)$ & 25 & 0.16 & 0.15 & 0.40 \\
+$[-0.40, -0.35)$ & 25 & 0.20 & 0.12 & 0.36 \\
+$[-0.35, -0.30)$ & 25 & 0.12 & 0.21 & 0.24 \\
+$[-0.30, -0.25)$ & 25 & 0.20 & 0.14 & 0.20 \\
+$[-0.25, -0.20)$ & 25 & 0.12 & 0.18 & 0.24 \\
+$[-0.20, -0.15)$ & 25 & 0.24 & 0.20 & 0.28 \\
+$[-0.15, -0.10)$ & 25 & 0.16 & 0.31 & 0.28 \\
+$[-0.10, -0.05)$ & 25 & 0.32 & 0.40 & 0.04 \\
+$[-0.05, 0.00)$ & 25 & 0.60 & 0.62 & 0.04 \\
+$[0.00, 0.05)$ & 25 & 0.84 & 0.81 & 0.12 \\
+$[0.05, 0.10)$ & 25 & 0.80 & 0.94 & 0.56 \\
+$[0.10, 0.15)$ & 25 & 0.96 & 0.96 & 0.64 \\
+$[0.15, 0.20)$ & 25 & 0.96 & 0.95 & 0.84 \\
+\hline
+\end{tabular}
+\end{table}

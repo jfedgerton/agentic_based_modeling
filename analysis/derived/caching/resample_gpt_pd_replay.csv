@@ -1,0 +1,4 @@
+provider,arm,situations,modal_differs_from_cached,cached_cooperation,modal_cooperation,modal_min_seed,modal_max_seed,fresh_draw_cooperation,fresh_min,fresh_max,unseen_share,draws_per_situation,unreadable_share,served_models
+openai,calculator,26,5,0.3244,0.0,0.0,0.0,0.0829,0.0814,0.0855,0.0002,100,0.0,gpt-5.4-mini-2026-03-17
+openai,reasoner,20,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100,0.0,gpt-5.4-mini-2026-03-17
+openai,roleplayer,28,5,0.3937,0.0,0.0,0.0,0.1776,0.1736,0.1819,0.0,100,0.0,gpt-5.4-mini-2026-03-17

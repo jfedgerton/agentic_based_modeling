@@ -1,0 +1,13 @@
+game,provider,arm,decisions,distinct_prompts,reused_share_all,decisions_steps51_100,reused_share_steps51_100
+pd,openai,calculator,200000,27,0.9999,100000,1.0
+pd,openai,reasoner,200000,20,0.9999,100000,1.0
+pd,openai,roleplayer,200000,28,0.9999,100000,1.0
+pd,deepseek,calculator,200000,20,0.9999,100000,1.0
+pd,deepseek,reasoner,200000,20,0.9999,100000,1.0
+pd,deepseek,roleplayer,200000,20,0.9999,100000,1.0
+cv,openai,calculator,203415,199233,0.0206,87118,0.0344
+cv,openai,reasoner,559869,396072,0.2926,279926,0.3866
+cv,openai,roleplayer,556191,395090,0.2897,277934,0.3804
+cv,deepseek,calculator,514357,397837,0.2265,257032,0.3036
+cv,deepseek,reasoner,559937,394252,0.2959,279961,0.3933
+cv,deepseek,roleplayer,558762,397377,0.2888,279242,0.3774

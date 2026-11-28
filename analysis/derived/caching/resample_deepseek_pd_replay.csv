@@ -1,0 +1,4 @@
+provider,arm,situations,modal_differs_from_cached,cached_cooperation,modal_cooperation,modal_min_seed,modal_max_seed,fresh_draw_cooperation,fresh_min,fresh_max,unseen_share,draws_per_situation,unreadable_share,served_models
+deepseek,calculator,19,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,0.0526,deepseek-flash
+deepseek,reasoner,20,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,0.05,deepseek-flash
+deepseek,roleplayer,20,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,0.065,deepseek-flash

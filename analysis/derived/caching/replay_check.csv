@@ -1,0 +1,7 @@
+provider,arm,table_entries,replay_exact,tail_cooperation
+openai,calculator,26,True,0.3244
+openai,reasoner,20,True,0.0
+openai,roleplayer,28,True,0.3937
+deepseek,calculator,19,True,0.0
+deepseek,reasoner,20,True,0.0
+deepseek,roleplayer,20,True,0.0

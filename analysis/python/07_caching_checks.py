@@ -14,9 +14,11 @@ results depend on it. Every part writes a CSV to analysis/derived/caching/. Seed
   5. threshold0   classic civil-violence benchmark with activation threshold 0 (the rule the
                   calculator prompt implies) instead of 0.1
   6. resample     summaries of fresh-draw runs from scripts/resample_states.py, if their folders exist:
-                  GPT prisoner's dilemma (modal vs cached answer, deterministic replay with modal
-                  answers, fresh-draw replay sampling each decision from the resampled rates), DeepSeek's current model vs cached answers, GPT civil violence (agreement
-                  within prompts, activation by net incentive)
+                  prisoner's dilemma, GPT and DeepSeek's current model (modal vs cached answer,
+                  deterministic replay with modal answers, fresh-draw replay sampling each decision
+                  from the resampled rates); GPT civil violence (agreement within prompts,
+                  activation by net incentive)
+  7. tables       LaTeX tables for the SM from the resample CSVs -> analysis/tables/si_caching_resample.tex
 
 Run from the repo root:
   python analysis/python/07_caching_checks.py --raw-root ~/Dropbox/ABM/five_simulation/PD_CV_outputs \
@@ -278,46 +280,47 @@ def load_resample(folder, game):
     return items, raw
 
 
+def pd_resample_summary(folder, provider, label):
+    """Per-situation summary of fresh prisoner's-dilemma draws, then replays of the grid with
+    (a) the cached answers, (b) the modal fresh answer, (c) a fresh draw for every decision."""
+    items, raw = load_resample(folder, "pd")
+    g = raw.groupby("item_id").agg(draws=("draw", "size"), strict_failures=("parse_failed", "sum"),
+                                   coop_share_lenient=("action_lenient", lambda x: (x == COOP).sum() / max((x != "").sum(), 1)),
+                                   unreadable=("action_lenient", lambda x: (x == "").mean())).reset_index()
+    assert (g.unreadable < 1).all(), f"{label}: a situation has no readable draw"
+    g["modal_answer"] = np.where(g.coop_share_lenient > 0.5, COOP, DEF)  # share among readable draws
+    s = items.drop(columns="prompt", errors="ignore").merge(g, on="item_id", validate="one_to_one")
+    assert len(s) == len(items), f"{label}: {len(items) - len(s)} situations have no draws"
+    s["modal_equals_cached"] = s.modal_answer == s.cached_action
+    s["served_models"] = ", ".join(sorted(raw.served_model.astype(str).unique()))
+    save(s.round(3), f"resample_{label}_pd_by_situation.csv")
+    rows = []
+    for arm in ARMS:
+        tab, runs = pd_table(arm, provider)
+        sub = s[s.arm == arm]
+        modal = {(r.own, r.coop_count, r.best): r.modal_answer for r in sub.itertuples()}
+        assert set(modal) == set(tab), f"{label}/{arm}: resampled situations differ from the cached table"
+        _Stats.unseen = _Stats.total = 0
+        tails = [replay(modal, seed, arm)[50:].mean() for seed, _ in runs]
+        prob = {(r.own, r.coop_count, r.best): r.coop_share_lenient for r in sub.itertuples()}
+        rng = np.random.default_rng(SEED)
+        fresh = [replay_stochastic(prob, seed, arm, rng)[50:].mean() for seed, _ in runs for _rep in range(4)]
+        rows.append(dict(provider=provider, arm=arm, situations=len(modal),
+                         modal_differs_from_cached=int((~sub.modal_equals_cached).sum()),
+                         cached_cooperation=np.mean([replay(tab, s_, arm)[50:].mean() for s_, _ in runs]),
+                         modal_cooperation=np.mean(tails), modal_min_seed=min(tails), modal_max_seed=max(tails),
+                         fresh_draw_cooperation=np.mean(fresh), fresh_min=min(fresh), fresh_max=max(fresh),
+                         unseen_share=_Stats.unseen / _Stats.total, draws_per_situation=int(s.draws.min()),
+                         unreadable_share=(sub.unreadable * sub.draws).sum() / sub.draws.sum(),
+                         served_models=s.served_models.iloc[0]))
+    save(pd.DataFrame(rows).round(4), f"resample_{label}_pd_replay.csv")
+
+
 def part_resample(root):
     root = os.path.expanduser(root)
-    gpt_pd = os.path.join(root, "gpt_pd")
-    if os.path.exists(os.path.join(gpt_pd, "raw.jsonl")):
-        items, raw = load_resample(gpt_pd, "pd")
-        g = raw.groupby("item_id").agg(draws=("draw", "size"), strict_failures=("parse_failed", "sum"),
-                                       coop_share_lenient=("action_lenient", lambda x: (x == COOP).mean()),
-                                       unreadable=("action_lenient", lambda x: (x == "").mean())).reset_index()
-        g["modal_answer"] = np.where(g.coop_share_lenient > 0.5, COOP, DEF)
-        s = items.drop(columns="prompt", errors="ignore").merge(g, on="item_id")
-        s["modal_equals_cached"] = s.modal_answer == s.cached_action
-        s["served_models"] = ", ".join(sorted(raw.served_model.astype(str).unique()))
-        save(s.round(3), "resample_gpt_pd_by_situation.csv")
-        rows = []
-        for arm in ARMS:
-            tab, runs = pd_table(arm, "openai")
-            sub = s[s.arm == arm]
-            modal = {(r.own, r.coop_count, r.best): r.modal_answer for r in sub.itertuples()}
-            assert set(modal) == set(tab), f"{arm}: resampled situations differ from the cached table"
-            _Stats.unseen = _Stats.total = 0
-            tails = [replay(modal, seed, arm)[50:].mean() for seed, _ in runs]
-            prob = {(r.own, r.coop_count, r.best): r.coop_share_lenient for r in sub.itertuples()}
-            rng = np.random.default_rng(SEED)
-            fresh = [replay_stochastic(prob, seed, arm, rng)[50:].mean() for seed, _ in runs for _rep in range(4)]
-            rows.append(dict(arm=arm, situations=len(modal), modal_differs_from_cached=int((~sub.modal_equals_cached).sum()),
-                             cached_cooperation=np.mean([replay(tab, s_, arm)[50:].mean() for s_, _ in runs]),
-                             modal_cooperation=np.mean(tails), modal_min_seed=min(tails), modal_max_seed=max(tails),
-                             fresh_draw_cooperation=np.mean(fresh), fresh_min=min(fresh), fresh_max=max(fresh),
-                             unseen_share=_Stats.unseen / _Stats.total))
-        save(pd.DataFrame(rows).round(4), "resample_gpt_pd_replay.csv")
-    ds = os.path.join(root, "deepseek_drift_pd")
-    if os.path.exists(os.path.join(ds, "raw.jsonl")):
-        items, raw = load_resample(ds, "pd")
-        g = raw.groupby("item_id").agg(draws=("draw", "size"),
-                                       coop_share=("action_lenient", lambda x: (x == COOP).mean())).reset_index()
-        g["modal_answer"] = np.where(g.coop_share > 0.5, COOP, DEF)
-        s = items.drop(columns="prompt", errors="ignore").merge(g, on="item_id")
-        s["agrees_with_cached_v4"] = s.modal_answer == s.cached_action
-        s["served_models"] = ", ".join(sorted(raw.served_model.astype(str).unique()))
-        save(s.round(3), "deepseek_current_vs_cached_pd.csv")
+    for sub, provider, label in [("gpt_pd", "openai", "gpt"), ("deepseek_drift_pd", "deepseek", "deepseek")]:
+        if os.path.exists(os.path.join(root, sub, "raw.jsonl")):
+            pd_resample_summary(os.path.join(root, sub), provider, label)
     cv = os.path.join(root, "gpt_cv")
     if os.path.exists(os.path.join(cv, "raw.jsonl")):
         items, raw = load_resample(cv, "cv")
@@ -333,10 +336,82 @@ def part_resample(root):
         save(b.round(3), "resample_gpt_cv_by_bin.csv")
 
 
+
+# ---------------------------------------------------------------- 7. tables
+def part_tables():
+    """SM tables from the resample CSVs written by part 6."""
+    path = os.path.join(OUT, "resample_gpt_pd_replay.csv")
+    assert os.path.exists(path), "run the resample part first"
+    rep = [pd.read_csv(path)]
+    ds_path = os.path.join(OUT, "resample_deepseek_pd_replay.csv")
+    if os.path.exists(ds_path):
+        rep.append(pd.read_csv(ds_path))
+    rep = pd.concat(rep)
+    model = {"openai": "GPT", "deepseek": "DeepSeek"}
+    framing = {"calculator": "Calculator", "reasoner": "Reasoner", "roleplayer": "Role-player"}
+    lines = [r"\begin{table}[H]", r"\centering",
+             r"\caption{\textbf{Prisoner's dilemma with fresh draws instead of cached answers.} "
+             r"The archived runs cached one response per distinct prompt, so every agent in the same situation "
+             r"(own last action, number of cooperating neighbors, best neighbor's action, own payoff) received the "
+             r"same answer. We re-queried every situation without the cache and replayed each arm's five seeds on the "
+             r"archived grid code. Cooperation is the mean share of cooperators in steps 51--100. \emph{Cached} "
+             r"replays the archived answers and reproduces the archived runs exactly. \emph{Modal} uses each "
+             r"situation's most common fresh answer. \emph{Fresh draws} draws every decision from the situation's "
+             r"fresh cooperation rate (four runs per seed, range across the 20 runs in brackets). "
+             + " ".join(f"{model[p]} draws came from {g.served_models.iloc[0]}"
+                        + (" (the model DeepSeek now serves under the archived model name deepseek-v4-flash)"
+                           if p == "deepseek" else "")
+                        + f", {int(g.draws_per_situation.iloc[0])} per "
+                        + ("situation, at temperature 0 as in the archived runs" if p == "deepseek"
+                           else "situation, at the default temperature as in the archived runs")
+                        + (f"; {(g.unreadable_share * g.situations).sum() / g.situations.sum():.1%} of draws gave no "
+                           "readable answer and are excluded.".replace("%", r"\%") if (g.unreadable_share > 0).any() else ".")
+                        for p, g in rep.groupby("provider", sort=False))
+             + r" Values are in \texttt{analysis/derived/caching/resample\_*\_pd\_replay.csv}.}",
+             r"\label{tab:resample-pd}", r"\small",
+             r"\begin{tabular}{llrrrrl}", r"\hline",
+             r" & & & Modal answer & \multicolumn{3}{c}{Cooperation, steps 51--100} \\",
+             r"Model & Framing & Situations & differs from cached & Cached & Modal & Fresh draws \\", r"\hline"]
+    for r in rep.itertuples():
+        lines.append(f"{model[r.provider]} & {framing[r.arm]} & {r.situations} & {r.modal_differs_from_cached} & "
+                     f"{r.cached_cooperation:.3f} & {r.modal_cooperation:.3f} & "
+                     f"{r.fresh_draw_cooperation:.3f} [{r.fresh_min:.3f}, {r.fresh_max:.3f}] \\\\")
+    lines += [r"\hline", r"\end{tabular}", r"\end{table}", ""]
+
+    cv_path = os.path.join(OUT, "resample_gpt_cv_by_bin.csv")
+    assert os.path.exists(cv_path), "run the resample part first"
+    b = pd.read_csv(cv_path)
+    byp = pd.read_csv(os.path.join(OUT, "resample_gpt_cv_by_prompt.csv"))
+    assert int(b.prompts.sum()) == len(byp), "bin and prompt files disagree"
+    lines += [r"\begin{table}[H]", r"\centering",
+              r"\caption{\textbf{Civil violence calculator agents (GPT) with fresh draws.} "
+              f"We drew {int(b.prompts.iloc[0])} archived prompts at random (seed {SEED}) from each 0.05 interval of "
+              r"net incentive (grievance minus risk aversion times arrest probability) among steps 51--100 of the "
+              f"five calculator runs, and queried each prompt {int(byp.draws.iloc[0])} times without the cache "
+              f"({rep[rep.provider == 'openai'].served_models.iloc[0]}, default temperature). "
+              r"\emph{Cached} is the share of sampled prompts whose archived answer was active. \emph{Fresh} is the "
+              r"share of fresh draws that were active. \emph{Unanimous} is the share of prompts whose fresh draws all "
+              f"gave the same answer. Overall, {byp.cached_action.eq('ACTIVE').mean():.3f} of cached and "
+              f"{byp.active_share.mean():.3f} of fresh answers were active. "
+              r"Values are in \texttt{analysis/derived/caching/resample\_gpt\_cv\_by\_bin.csv}.}",
+              r"\label{tab:resample-cv}", r"\small",
+              r"\begin{tabular}{lrrrr}", r"\hline",
+              r"Net incentive & Prompts & Cached active & Fresh active & Unanimous \\", r"\hline"]
+    for r in b.itertuples():
+        lo, hi = round(r.bin, 2) + 0.0, round(r.bin + 0.05, 2) + 0.0  # + 0.0 turns -0.0 into 0.0
+        lines.append(f"$[{lo:.2f}, {hi:.2f})$ & {r.prompts} & {r.cached_active:.2f} & {r.resampled_active:.2f} & "
+                     f"{r.share_unanimous:.2f} \\\\")
+    lines += [r"\hline", r"\end{tabular}", r"\end{table}", ""]
+    tdir = os.path.join(ROOT, "analysis/tables")
+    os.makedirs(tdir, exist_ok=True)
+    with open(os.path.join(tdir, "si_caching_resample.tex"), "w") as f:
+        f.write("\n".join(lines))
+    print("wrote analysis/tables/si_caching_resample.tex")
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--parts", nargs="+",
-                    default=["reuse", "texts", "replay", "perturb", "threshold0", "resample"])
+                    default=["reuse", "texts", "replay", "perturb", "threshold0", "resample", "tables"])
     ap.add_argument("--raw-root", default="~/Dropbox/ABM/five_simulation/PD_CV_outputs")
     ap.add_argument("--resample-root", default="~/Dropbox/ABM/sm_checks")
     a = ap.parse_args()
@@ -345,7 +420,7 @@ def main():
         print(f"== {part}", flush=True)
         {"reuse": lambda: part_reuse(a.raw_root), "texts": part_texts, "replay": part_replay,
          "perturb": part_perturb, "threshold0": part_threshold0,
-         "resample": lambda: part_resample(a.resample_root)}[part]()
+         "resample": lambda: part_resample(a.resample_root), "tables": part_tables}[part]()
 
 
 if __name__ == "__main__":
