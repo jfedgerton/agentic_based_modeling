@@ -73,7 +73,8 @@ class PDGridModel(Model):
                  llm_provider: Optional[LLMProvider] = None,
                  logger: Optional[ExperimentLogger] = None,
                  panel_writer: Optional[AgentPanelWriter] = None,
-                 seed: Optional[int] = None):
+                 seed: Optional[int] = None,
+                 self_interaction: bool = False):
         super().__init__(seed=seed)
 
         self.width = width
@@ -82,6 +83,9 @@ class PDGridModel(Model):
         self.logger = logger
         self.schedule_step = 0
         self.panel = panel_writer or disabled_writer()
+        # Nowak & May (1992) count one game against oneself in each round's payoff.
+        # False (default) reproduces every archived run.
+        self.self_interaction = self_interaction
 
         self.payoff_matrix = payoff_matrix or {
             "CC": 3, "CD": 0, "DC": 5, "DD": 1,
@@ -143,6 +147,8 @@ class PDGridModel(Model):
                     continue
                 key = agent.action[0] + neighbor.action[0]  # e.g. "CC", "CD"
                 total += pm[key]
+            if self.self_interaction:
+                total += pm[agent.action[0] * 2]  # "CC" for cooperators, "DD" for defectors
             agent.payoff = total
 
     def step(self):

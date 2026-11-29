@@ -180,6 +180,32 @@ class DeepSeekProvider(LLMProvider):
         return response.choices[0].message.content
 
 
+class OpenRouterProvider(LLMProvider):
+    """OpenRouter API provider (OpenAI-compatible endpoint, one key for many models)."""
+
+    def __init__(self, **kwargs):
+        model = kwargs.pop("model", "anthropic/claude-haiku-5.5")
+        super().__init__(model=model, **kwargs)
+        from openai import OpenAI
+        self.client = OpenAI(
+            api_key=os.environ.get("OPENROUTER_API_KEY"),
+            base_url="https://openrouter.ai/api/v1",
+        )
+
+    def _call_api(self, prompt: str) -> str:
+        response = self.client.chat.completions.create(
+            model=self.model,
+            messages=[{"role": "user", "content": prompt}],
+            temperature=self.temperature,
+            max_tokens=self.max_tokens,
+        )
+        usage = response.usage
+        if usage:
+            self._total_prompt_tokens += usage.prompt_tokens
+            self._total_completion_tokens += usage.completion_tokens
+        return response.choices[0].message.content
+
+
 class DoubaoSeedLiteProvider(LLMProvider):
     """Doubao Seed Lite API provider (Volcengine, OpenAI-compatible endpoint)."""
 
@@ -391,6 +417,7 @@ def get_provider(provider_name: str, cache: Optional[PromptCache] = None,
         "gemini": GeminiProvider,
         "deepseek": DeepSeekProvider,
         "doubao": DoubaoSeedLiteProvider,
+        "openrouter": OpenRouterProvider,
         "mock": MockProvider,
     }
     if provider_name not in providers:
