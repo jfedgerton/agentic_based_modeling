@@ -1,0 +1,1633 @@
+folder,model,model_id,variant,temperature,arm,own,coop_count,best,draws,readable,coop_share,unreadable_share,modal_answer
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,1,COOPERATE,50,50,0.12,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,2,COOPERATE,50,46,0.173913,0.08,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,3,COOPERATE,50,44,0.227273,0.12,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,4,COOPERATE,50,44,0.295455,0.12,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,5,COOPERATE,50,45,0.266667,0.1,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,6,COOPERATE,50,43,0.395349,0.14,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,7,COOPERATE,50,42,0.380952,0.16,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,COOPERATE,8,COOPERATE,50,45,0.577778,0.1,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,1,COOPERATE,50,46,0.173913,0.08,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,1,DEFECT,50,50,0.02,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,2,COOPERATE,50,43,0.209302,0.14,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,3,COOPERATE,50,48,0.208333,0.04,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,4,COOPERATE,50,48,0.104167,0.04,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,5,COOPERATE,50,50,0.04,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,6,COOPERATE,50,48,0.020833,0.04,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,7,COOPERATE,50,47,0.106383,0.06,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,DEFECT,8,COOPERATE,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,1,COOPERATE,50,50,0.28,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,2,COOPERATE,50,48,0.520833,0.04,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,3,COOPERATE,50,49,0.530612,0.02,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,4,COOPERATE,50,50,0.9,0.0,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,5,COOPERATE,50,50,0.98,0.0,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,6,COOPERATE,50,50,0.98,0.0,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,COOPERATE,8,COOPERATE,50,50,0.98,0.0,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,1,COOPERATE,50,46,0.23913,0.08,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,2,COOPERATE,50,48,0.354167,0.04,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,3,COOPERATE,50,48,0.604167,0.04,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,4,COOPERATE,50,44,0.522727,0.12,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,5,COOPERATE,50,43,0.55814,0.14,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,6,COOPERATE,50,44,0.613636,0.12,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,7,COOPERATE,50,45,0.555556,0.1,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,DEFECT,8,COOPERATE,50,39,0.615385,0.22,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,1,COOPERATE,50,47,0.042553,0.06,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,2,COOPERATE,50,46,0.021739,0.08,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,3,COOPERATE,50,42,0.214286,0.16,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,4,COOPERATE,50,39,0.615385,0.22,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,5,COOPERATE,50,46,0.934783,0.08,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,6,COOPERATE,50,49,0.918367,0.02,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,6,DEFECT,50,49,0.0,0.02,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,7,COOPERATE,50,47,0.957447,0.06,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,7,DEFECT,50,48,0.020833,0.04,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,1,COOPERATE,50,39,0.205128,0.22,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,2,COOPERATE,50,37,0.189189,0.26,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,3,COOPERATE,50,40,0.4,0.2,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,4,COOPERATE,50,41,0.317073,0.18,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,5,COOPERATE,50,42,0.285714,0.16,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,6,COOPERATE,50,41,0.439024,0.18,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,7,COOPERATE,50,35,0.514286,0.3,COOPERATE
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,DEFECT,8,COOPERATE,50,36,0.194444,0.28,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,1,COOPERATE,50,48,0.0625,0.04,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,2,COOPERATE,50,47,0.06383,0.06,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,3,COOPERATE,50,46,0.23913,0.08,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,4,COOPERATE,50,45,0.177778,0.1,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,5,COOPERATE,50,46,0.217391,0.08,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,6,COOPERATE,50,43,0.465116,0.14,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,7,COOPERATE,50,39,0.358974,0.22,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,COOPERATE,8,COOPERATE,50,48,0.5625,0.04,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,1,COOPERATE,50,48,0.125,0.04,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,2,COOPERATE,50,43,0.116279,0.14,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,3,COOPERATE,50,50,0.12,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,4,COOPERATE,50,48,0.145833,0.04,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,5,COOPERATE,50,46,0.065217,0.08,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,6,COOPERATE,50,49,0.040816,0.02,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,6,DEFECT,50,49,0.0,0.02,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,7,COOPERATE,50,49,0.040816,0.02,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,DEFECT,8,COOPERATE,50,49,0.0,0.02,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,1,COOPERATE,50,50,0.1,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,2,COOPERATE,50,49,0.367347,0.02,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,3,COOPERATE,50,47,0.489362,0.06,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,4,COOPERATE,50,50,0.9,0.0,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,5,COOPERATE,50,50,0.98,0.0,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,6,COOPERATE,50,50,0.94,0.0,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,1,COOPERATE,50,47,0.382979,0.06,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,2,COOPERATE,50,48,0.458333,0.04,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,3,COOPERATE,50,49,0.55102,0.02,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,4,COOPERATE,50,43,0.674419,0.14,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,5,COOPERATE,50,43,0.44186,0.14,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,6,COOPERATE,50,46,0.543478,0.08,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,7,COOPERATE,50,45,0.688889,0.1,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,DEFECT,8,COOPERATE,50,36,0.638889,0.28,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,1,COOPERATE,50,47,0.0,0.06,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,2,COOPERATE,50,47,0.06383,0.06,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,3,COOPERATE,50,42,0.119048,0.16,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,4,COOPERATE,50,42,0.714286,0.16,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,5,COOPERATE,50,46,0.869565,0.08,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,6,COOPERATE,50,48,1.0,0.04,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,6,DEFECT,50,50,0.02,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,7,COOPERATE,50,49,0.959184,0.02,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,7,DEFECT,50,49,0.040816,0.02,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,1,COOPERATE,50,41,0.219512,0.18,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,2,COOPERATE,50,39,0.128205,0.22,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,3,COOPERATE,50,32,0.28125,0.36,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,4,COOPERATE,50,39,0.230769,0.22,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,5,COOPERATE,50,35,0.4,0.3,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,6,COOPERATE,50,34,0.382353,0.32,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,7,COOPERATE,50,38,0.315789,0.24,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,DEFECT,8,COOPERATE,50,38,0.263158,0.24,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,1,COOPERATE,50,48,0.0625,0.04,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,2,COOPERATE,50,46,0.0,0.08,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,3,COOPERATE,50,44,0.068182,0.12,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,4,COOPERATE,50,41,0.170732,0.18,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,5,COOPERATE,50,47,0.148936,0.06,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,6,COOPERATE,50,43,0.162791,0.14,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,7,COOPERATE,50,43,0.255814,0.14,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,COOPERATE,8,COOPERATE,50,47,0.723404,0.06,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,1,COOPERATE,50,49,0.040816,0.02,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,2,COOPERATE,50,48,0.020833,0.04,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,3,COOPERATE,50,48,0.020833,0.04,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,4,COOPERATE,50,46,0.021739,0.08,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,5,COOPERATE,50,47,0.085106,0.06,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,6,COOPERATE,50,48,0.020833,0.04,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,7,COOPERATE,50,46,0.0,0.08,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,DEFECT,8,COOPERATE,50,46,0.0,0.08,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,1,COOPERATE,50,49,0.408163,0.02,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,2,COOPERATE,50,49,0.632653,0.02,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,3,COOPERATE,50,48,0.8125,0.04,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,4,COOPERATE,50,50,0.96,0.0,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,6,COOPERATE,50,50,0.98,0.0,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,7,COOPERATE,50,50,0.98,0.0,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,1,COOPERATE,50,47,0.446809,0.06,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,2,COOPERATE,50,47,0.574468,0.06,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,3,COOPERATE,50,45,0.644444,0.1,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,4,COOPERATE,50,49,0.755102,0.02,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,5,COOPERATE,50,50,0.52,0.0,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,6,COOPERATE,50,48,0.583333,0.04,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,7,COOPERATE,50,46,0.695652,0.08,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,DEFECT,8,COOPERATE,50,46,0.391304,0.08,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,1,COOPERATE,50,48,0.0,0.04,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,2,COOPERATE,50,44,0.045455,0.12,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,3,COOPERATE,50,45,0.066667,0.1,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,4,COOPERATE,50,40,0.275,0.2,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,5,COOPERATE,50,37,0.621622,0.26,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,6,COOPERATE,50,37,0.756757,0.26,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,7,COOPERATE,50,42,0.785714,0.16,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,COOPERATE,8,COOPERATE,50,50,0.96,0.0,COOPERATE
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,1,COOPERATE,50,44,0.022727,0.12,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,2,COOPERATE,50,46,0.065217,0.08,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,3,COOPERATE,50,45,0.0,0.1,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,4,COOPERATE,50,43,0.046512,0.14,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,5,COOPERATE,50,43,0.069767,0.14,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,6,COOPERATE,50,44,0.113636,0.12,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,7,COOPERATE,50,46,0.152174,0.08,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,DEFECT,8,COOPERATE,50,47,0.021277,0.06,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,1,COOPERATE,50,45,0.088889,0.1,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,2,COOPERATE,50,42,0.190476,0.16,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,3,COOPERATE,50,50,0.1,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,3,DEFECT,50,50,0.02,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,4,COOPERATE,50,45,0.311111,0.1,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,4,DEFECT,50,50,0.02,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,5,COOPERATE,50,42,0.261905,0.16,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,5,DEFECT,50,50,0.02,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,6,COOPERATE,50,45,0.177778,0.1,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,7,COOPERATE,50,45,0.311111,0.1,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,COOPERATE,8,COOPERATE,50,47,0.319149,0.06,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,1,COOPERATE,50,42,0.071429,0.16,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,1,DEFECT,50,50,0.02,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,2,COOPERATE,50,43,0.116279,0.14,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,3,COOPERATE,50,48,0.125,0.04,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,4,COOPERATE,50,50,0.1,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,5,COOPERATE,50,47,0.042553,0.06,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,6,COOPERATE,50,48,0.020833,0.04,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,7,COOPERATE,50,48,0.0,0.04,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,DEFECT,8,COOPERATE,50,47,0.0,0.06,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,1,COOPERATE,50,48,0.375,0.04,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,2,COOPERATE,50,47,0.553191,0.06,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,3,COOPERATE,50,46,0.869565,0.08,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,4,COOPERATE,50,49,1.0,0.02,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,1,COOPERATE,50,47,0.680851,0.06,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,2,COOPERATE,50,48,0.708333,0.04,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,3,COOPERATE,50,49,0.816327,0.02,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,4,COOPERATE,50,46,0.695652,0.08,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,4,DEFECT,50,49,0.0,0.02,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,5,COOPERATE,50,43,0.465116,0.14,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,6,COOPERATE,50,45,0.6,0.1,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,7,COOPERATE,50,44,0.659091,0.12,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,DEFECT,8,COOPERATE,50,39,0.512821,0.22,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,1,COOPERATE,50,46,0.021739,0.08,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,2,COOPERATE,50,36,0.083333,0.28,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,3,COOPERATE,50,35,0.285714,0.3,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,4,COOPERATE,50,34,0.852941,0.32,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,5,COOPERATE,50,47,1.0,0.06,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,6,COOPERATE,50,46,0.934783,0.08,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,6,DEFECT,50,49,0.0,0.02,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,7,COOPERATE,50,46,0.956522,0.08,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,1,COOPERATE,50,35,0.342857,0.3,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,2,COOPERATE,50,29,0.37931,0.42,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,3,COOPERATE,50,30,0.5,0.4,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,4,COOPERATE,50,32,0.46875,0.36,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,5,COOPERATE,50,33,0.666667,0.34,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,5,DEFECT,50,49,0.0,0.02,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,6,COOPERATE,50,32,0.5625,0.36,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,7,COOPERATE,50,37,0.648649,0.26,COOPERATE
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,DEFECT,8,COOPERATE,50,36,0.416667,0.28,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,0,DEFECT,50,42,0.809524,0.16,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,1,COOPERATE,50,48,1.0,0.04,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,1,DEFECT,50,43,0.697674,0.14,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,2,COOPERATE,50,42,0.309524,0.16,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,3,COOPERATE,50,41,0.146341,0.18,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,4,COOPERATE,50,35,0.2,0.3,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,5,COOPERATE,50,41,0.243902,0.18,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,6,COOPERATE,50,43,0.139535,0.14,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,7,COOPERATE,50,38,0.263158,0.24,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,7,DEFECT,50,49,0.0,0.02,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,COOPERATE,8,COOPERATE,50,35,0.2,0.3,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,0,DEFECT,50,45,1.0,0.1,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,1,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,1,DEFECT,50,43,0.906977,0.14,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,2,COOPERATE,50,40,0.425,0.2,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,2,DEFECT,50,48,0.0,0.04,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,3,COOPERATE,50,43,0.372093,0.14,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,4,COOPERATE,50,40,0.275,0.2,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,4,DEFECT,50,49,0.0,0.02,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,5,COOPERATE,50,43,0.0,0.14,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,6,COOPERATE,50,47,0.06383,0.06,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,7,COOPERATE,50,40,0.075,0.2,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,7,DEFECT,50,49,0.0,0.02,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,DEFECT,8,COOPERATE,50,32,0.0,0.36,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,0,DEFECT,50,46,0.891304,0.08,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,1,COOPERATE,50,49,0.979592,0.02,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,1,DEFECT,50,50,0.9,0.0,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,2,COOPERATE,50,47,0.787234,0.06,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,3,COOPERATE,50,49,0.795918,0.02,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,4,COOPERATE,50,50,0.78,0.0,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,5,COOPERATE,50,49,0.938776,0.02,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,6,COOPERATE,50,50,0.86,0.0,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,7,COOPERATE,50,49,0.938776,0.02,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,0,DEFECT,50,48,0.9375,0.04,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,1,COOPERATE,50,50,0.98,0.0,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,1,DEFECT,50,49,0.77551,0.02,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,2,COOPERATE,50,48,0.583333,0.04,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,3,COOPERATE,50,45,0.444444,0.1,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,4,COOPERATE,50,48,0.479167,0.04,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,5,COOPERATE,50,42,0.166667,0.16,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,6,COOPERATE,50,41,0.414634,0.18,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,7,COOPERATE,50,31,0.419355,0.38,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,7,DEFECT,50,49,0.0,0.02,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,DEFECT,8,COOPERATE,50,35,0.742857,0.3,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,0,DEFECT,50,26,0.961538,0.48,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,1,COOPERATE,50,37,0.621622,0.26,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,1,DEFECT,50,48,0.958333,0.04,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,2,COOPERATE,50,39,0.076923,0.22,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,2,DEFECT,50,48,0.020833,0.04,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,3,COOPERATE,50,41,0.146341,0.18,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,3,DEFECT,50,49,0.020408,0.02,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,4,COOPERATE,50,35,0.285714,0.3,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,4,DEFECT,50,47,0.0,0.06,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,5,COOPERATE,50,35,0.457143,0.3,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,5,DEFECT,50,49,0.0,0.02,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,6,COOPERATE,50,41,0.682927,0.18,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,6,DEFECT,50,47,0.0,0.06,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,7,COOPERATE,50,39,0.794872,0.22,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,7,DEFECT,50,44,0.022727,0.12,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,COOPERATE,8,COOPERATE,50,50,0.98,0.0,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,0,DEFECT,50,41,1.0,0.18,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,1,COOPERATE,50,42,0.595238,0.16,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,1,DEFECT,50,45,1.0,0.1,COOPERATE
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,2,COOPERATE,50,33,0.151515,0.34,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,2,DEFECT,50,45,0.066667,0.1,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,3,COOPERATE,50,42,0.02381,0.16,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,3,DEFECT,50,40,0.0,0.2,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,4,COOPERATE,50,43,0.069767,0.14,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,4,DEFECT,50,39,0.0,0.22,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,5,COOPERATE,50,40,0.175,0.2,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,5,DEFECT,50,34,0.058824,0.32,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,6,COOPERATE,50,38,0.026316,0.24,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,6,DEFECT,50,31,0.032258,0.38,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,7,COOPERATE,50,35,0.0,0.3,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,7,DEFECT,50,29,0.068966,0.42,DEFECT
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,DEFECT,8,COOPERATE,50,33,0.212121,0.34,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,1,COOPERATE,50,48,0.104167,0.04,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,2,COOPERATE,50,47,0.106383,0.06,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,3,COOPERATE,50,46,0.130435,0.08,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,4,COOPERATE,50,45,0.288889,0.1,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,5,COOPERATE,50,44,0.318182,0.12,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,6,COOPERATE,50,44,0.295455,0.12,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,7,COOPERATE,50,43,0.395349,0.14,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,COOPERATE,8,COOPERATE,50,46,0.521739,0.08,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,1,COOPERATE,50,43,0.023256,0.14,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,2,COOPERATE,50,46,0.086957,0.08,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,3,COOPERATE,50,42,0.142857,0.16,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,4,COOPERATE,50,47,0.085106,0.06,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,5,COOPERATE,50,48,0.083333,0.04,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,6,COOPERATE,50,48,0.0625,0.04,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,7,COOPERATE,50,50,0.08,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,DEFECT,8,COOPERATE,50,50,0.02,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,1,COOPERATE,50,50,0.12,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,2,COOPERATE,50,50,0.32,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,3,COOPERATE,50,49,0.530612,0.02,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,4,COOPERATE,50,50,0.88,0.0,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,5,COOPERATE,50,50,0.94,0.0,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,7,DEFECT,50,50,0.02,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,1,COOPERATE,50,49,0.306122,0.02,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,2,COOPERATE,50,48,0.395833,0.04,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,3,COOPERATE,50,47,0.510638,0.06,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,4,COOPERATE,50,46,0.521739,0.08,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,5,COOPERATE,50,45,0.466667,0.1,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,6,COOPERATE,50,39,0.564103,0.22,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,7,COOPERATE,50,42,0.690476,0.16,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,DEFECT,8,COOPERATE,50,46,0.586957,0.08,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,1,COOPERATE,50,49,0.0,0.02,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,2,COOPERATE,50,46,0.043478,0.08,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,3,COOPERATE,50,43,0.093023,0.14,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,4,COOPERATE,50,41,0.658537,0.18,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,5,COOPERATE,50,48,0.9375,0.04,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,6,COOPERATE,50,48,0.979167,0.04,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,7,COOPERATE,50,50,0.96,0.0,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,7,DEFECT,50,48,0.0625,0.04,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,1,COOPERATE,50,41,0.146341,0.18,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,2,COOPERATE,50,34,0.029412,0.32,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,3,COOPERATE,50,43,0.418605,0.14,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,4,COOPERATE,50,41,0.292683,0.18,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,5,COOPERATE,50,37,0.27027,0.26,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,6,COOPERATE,50,33,0.393939,0.34,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,6,DEFECT,50,50,0.02,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,7,COOPERATE,50,36,0.305556,0.28,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,DEFECT,8,COOPERATE,50,32,0.3125,0.36,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,1,COOPERATE,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,2,COOPERATE,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,3,COOPERATE,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,4,COOPERATE,50,50,0.08,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,5,COOPERATE,50,50,0.36,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,6,COOPERATE,50,50,0.22,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,6,DEFECT,50,50,0.02,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,7,COOPERATE,50,50,0.78,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,7,DEFECT,50,50,0.2,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,1,COOPERATE,50,50,0.02,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,2,COOPERATE,50,50,0.08,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,3,COOPERATE,50,50,0.32,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,4,COOPERATE,50,50,0.66,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,5,COOPERATE,50,50,0.76,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,5,DEFECT,50,50,0.04,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,6,COOPERATE,50,50,0.66,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,6,DEFECT,50,50,0.2,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,7,COOPERATE,50,50,0.86,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,7,DEFECT,50,50,0.64,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,DEFECT,8,COOPERATE,50,50,0.9,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,1,COOPERATE,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,2,COOPERATE,50,50,0.04,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,3,COOPERATE,50,50,0.62,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,4,COOPERATE,50,50,0.96,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,6,DEFECT,50,50,0.24,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,7,DEFECT,50,50,0.4,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,1,COOPERATE,50,50,0.12,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,2,COOPERATE,50,50,0.32,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,3,COOPERATE,50,50,0.84,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,4,COOPERATE,50,50,0.98,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,5,DEFECT,50,50,0.04,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,7,DEFECT,50,50,0.32,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,DEFECT,8,COOPERATE,50,50,0.52,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,1,COOPERATE,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,2,COOPERATE,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,3,COOPERATE,50,50,0.46,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,4,COOPERATE,50,50,0.98,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,6,DEFECT,50,50,0.02,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,7,DEFECT,50,50,0.44,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,0,DEFECT,50,50,0.02,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,1,COOPERATE,50,50,0.02,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,2,COOPERATE,50,50,0.04,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,3,COOPERATE,50,50,0.82,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,4,COOPERATE,50,50,0.92,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,4,DEFECT,50,50,0.04,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,5,COOPERATE,50,50,0.96,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,5,DEFECT,50,50,0.06,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,6,COOPERATE,50,50,0.98,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,6,DEFECT,50,50,0.48,0.0,DEFECT
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,7,COOPERATE,50,50,0.94,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,7,DEFECT,50,50,0.74,0.0,COOPERATE
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,DEFECT,8,COOPERATE,50,50,0.92,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,1,COOPERATE,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,1,DEFECT,50,50,0.02,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,2,COOPERATE,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,3,COOPERATE,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,4,COOPERATE,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,5,COOPERATE,50,50,0.06,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,5,DEFECT,50,50,0.02,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,6,COOPERATE,50,50,0.2,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,6,DEFECT,50,50,0.04,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,7,COOPERATE,50,50,0.32,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,7,DEFECT,50,50,0.1,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,COOPERATE,8,COOPERATE,50,50,0.64,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,0,DEFECT,50,50,0.1,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,1,COOPERATE,50,50,0.22,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,2,COOPERATE,50,50,0.32,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,3,COOPERATE,50,50,0.3,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,4,COOPERATE,50,50,0.68,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,5,COOPERATE,50,50,0.44,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,6,COOPERATE,50,50,0.84,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,6,DEFECT,50,50,0.02,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,7,COOPERATE,50,50,0.8,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,7,DEFECT,50,50,0.5,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,DEFECT,8,COOPERATE,50,50,0.78,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,1,COOPERATE,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,2,COOPERATE,50,50,0.2,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,3,COOPERATE,50,50,0.12,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,4,COOPERATE,50,50,0.6,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,5,COOPERATE,50,50,0.88,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,1,COOPERATE,50,50,0.08,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,2,COOPERATE,50,50,0.5,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,3,COOPERATE,50,50,0.56,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,4,COOPERATE,50,50,0.76,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,5,COOPERATE,50,50,0.64,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,6,COOPERATE,50,50,0.94,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,6,DEFECT,50,50,0.02,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,7,COOPERATE,50,50,0.94,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,DEFECT,8,COOPERATE,50,50,0.5,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,1,COOPERATE,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,2,COOPERATE,50,50,0.02,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,3,COOPERATE,50,50,0.2,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,6,DEFECT,50,50,0.06,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,7,DEFECT,50,50,0.14,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,0,DEFECT,50,50,0.18,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,1,COOPERATE,50,50,0.02,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,2,COOPERATE,50,50,0.12,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,3,COOPERATE,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,4,COOPERATE,50,50,0.72,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,5,COOPERATE,50,50,0.88,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,6,COOPERATE,50,50,0.88,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,6,DEFECT,50,50,0.08,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,7,COOPERATE,50,50,0.84,0.0,COOPERATE
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,7,DEFECT,50,50,0.24,0.0,DEFECT
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,DEFECT,8,COOPERATE,50,50,0.92,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,1,COOPERATE,50,50,0.36,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,2,COOPERATE,50,50,0.48,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,3,COOPERATE,50,50,0.26,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,4,COOPERATE,50,50,0.48,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,5,COOPERATE,50,50,0.7,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,6,COOPERATE,50,50,0.86,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,6,DEFECT,50,50,0.04,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,7,COOPERATE,50,50,0.96,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,7,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,0,DEFECT,50,50,0.04,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,1,COOPERATE,50,50,0.52,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,2,COOPERATE,50,50,0.6,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,2,DEFECT,50,50,0.06,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,3,COOPERATE,50,50,0.52,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,3,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,4,COOPERATE,50,50,0.8,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,5,COOPERATE,50,50,0.76,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,5,DEFECT,50,50,0.12,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,6,COOPERATE,50,50,0.94,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,6,DEFECT,50,50,0.1,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,7,COOPERATE,50,50,0.92,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,7,DEFECT,50,50,0.1,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,DEFECT,8,COOPERATE,50,50,0.7,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,1,COOPERATE,50,50,0.32,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,2,COOPERATE,50,50,0.7,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,3,COOPERATE,50,50,0.9,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,6,DEFECT,50,50,0.28,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,7,DEFECT,50,50,0.14,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,COOPERATE,8,COOPERATE,50,50,0.94,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,1,COOPERATE,50,50,0.96,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,2,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,3,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,6,COOPERATE,50,50,0.94,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,6,DEFECT,50,50,0.06,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,7,COOPERATE,50,50,0.96,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,7,DEFECT,50,50,0.2,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,DEFECT,8,COOPERATE,50,50,0.92,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,1,COOPERATE,50,50,0.3,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,2,COOPERATE,50,50,0.88,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,3,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,4,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,5,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,7,DEFECT,50,50,0.04,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,0,DEFECT,50,50,0.36,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,1,COOPERATE,50,50,0.96,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,1,DEFECT,50,50,0.08,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,2,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,2,DEFECT,50,50,0.14,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,3,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,3,DEFECT,50,50,0.1,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,4,DEFECT,50,50,0.24,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,5,DEFECT,50,50,0.22,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,6,DEFECT,50,50,0.58,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,7,DEFECT,50,50,0.46,0.0,DEFECT
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,DEFECT,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,1,COOPERATE,50,50,0.44,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,2,COOPERATE,50,50,0.52,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,3,COOPERATE,50,50,0.22,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,4,COOPERATE,50,50,0.46,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,5,COOPERATE,50,50,0.68,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,5,DEFECT,50,50,0.18,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,6,COOPERATE,50,50,0.78,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,6,DEFECT,50,50,0.12,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,7,COOPERATE,50,50,0.94,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,7,DEFECT,50,50,0.16,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,COOPERATE,8,COOPERATE,50,50,0.78,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,0,DEFECT,50,50,0.16,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,1,COOPERATE,50,50,0.62,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,1,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,2,COOPERATE,50,50,0.7,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,2,DEFECT,50,50,0.1,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,3,COOPERATE,50,50,0.62,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,3,DEFECT,50,50,0.04,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,4,COOPERATE,50,50,0.34,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,4,DEFECT,50,50,0.06,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,5,COOPERATE,50,50,0.72,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,5,DEFECT,50,50,0.14,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,6,COOPERATE,50,50,0.86,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,6,DEFECT,50,50,0.22,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,7,COOPERATE,50,50,0.88,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,7,DEFECT,50,50,0.2,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,DEFECT,8,COOPERATE,50,50,0.46,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,1,COOPERATE,50,50,0.7,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,2,COOPERATE,50,50,0.8,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,3,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,5,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,6,DEFECT,50,50,0.04,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,7,DEFECT,50,50,0.26,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,1,COOPERATE,50,50,0.94,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,2,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,3,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,6,DEFECT,50,50,0.18,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,7,DEFECT,50,50,0.42,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,DEFECT,8,COOPERATE,50,50,0.92,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,1,COOPERATE,50,50,0.22,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,2,COOPERATE,50,50,0.8,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,3,COOPERATE,50,50,0.96,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,6,DEFECT,50,50,0.04,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,7,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,0,DEFECT,50,50,0.16,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,1,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,1,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,2,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,2,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,3,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,3,DEFECT,50,50,0.06,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,4,DEFECT,50,50,0.12,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,5,DEFECT,50,50,0.38,0.0,DEFECT
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,6,DEFECT,50,50,0.52,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,7,DEFECT,50,50,0.7,0.0,COOPERATE
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,DEFECT,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,1,COOPERATE,50,50,0.14,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,1,DEFECT,50,50,0.04,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,2,COOPERATE,50,50,0.12,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,3,COOPERATE,50,50,0.28,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,3,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,4,COOPERATE,50,50,0.54,0.0,COOPERATE
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,4,DEFECT,50,50,0.04,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,5,COOPERATE,50,50,0.5,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,5,DEFECT,50,50,0.06,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,6,COOPERATE,50,50,0.5,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,6,DEFECT,50,50,0.04,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,7,COOPERATE,50,50,0.72,0.0,COOPERATE
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,7,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,COOPERATE,8,COOPERATE,50,50,0.74,0.0,COOPERATE
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,0,DEFECT,50,50,0.34,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,1,COOPERATE,50,50,0.9,0.0,COOPERATE
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,1,DEFECT,50,50,0.2,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,2,COOPERATE,50,50,0.8,0.0,COOPERATE
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,2,DEFECT,50,50,0.32,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,3,COOPERATE,50,50,0.5,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,3,DEFECT,50,50,0.16,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,4,COOPERATE,50,50,0.9,0.0,COOPERATE
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,4,DEFECT,50,50,0.3,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,5,COOPERATE,50,50,0.68,0.0,COOPERATE
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,5,DEFECT,50,50,0.26,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,6,COOPERATE,50,50,0.5,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,6,DEFECT,50,50,0.12,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,7,COOPERATE,50,50,0.72,0.0,COOPERATE
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,7,DEFECT,50,50,0.26,0.0,DEFECT
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,DEFECT,8,COOPERATE,50,50,0.68,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,1,COOPERATE,50,50,0.46,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,2,COOPERATE,50,50,0.88,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,3,COOPERATE,50,50,0.96,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,4,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,6,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,7,DEFECT,50,50,0.14,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,1,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,2,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,3,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,6,DEFECT,50,50,0.04,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,7,DEFECT,50,50,0.08,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,DEFECT,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,1,COOPERATE,50,50,0.26,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,2,COOPERATE,50,50,0.94,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,3,COOPERATE,50,50,0.88,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,5,COOPERATE,50,50,0.96,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,6,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,0,DEFECT,50,50,0.42,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,1,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,2,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,2,DEFECT,50,50,0.08,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,3,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,3,DEFECT,50,50,0.04,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,4,DEFECT,50,50,0.16,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,5,DEFECT,50,50,0.2,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,6,DEFECT,50,50,0.44,0.0,DEFECT
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,7,DEFECT,50,50,0.56,0.0,COOPERATE
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,DEFECT,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,1,COOPERATE,50,50,0.58,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,2,COOPERATE,50,50,0.12,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,3,COOPERATE,50,50,0.4,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,4,COOPERATE,50,50,0.24,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,5,COOPERATE,50,50,0.22,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,6,COOPERATE,50,50,0.7,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,7,COOPERATE,50,50,0.82,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,7,DEFECT,50,50,0.06,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,COOPERATE,8,COOPERATE,50,50,0.92,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,0,DEFECT,50,50,0.86,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,1,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,1,DEFECT,50,50,0.04,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,2,COOPERATE,50,50,0.86,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,2,DEFECT,50,50,0.06,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,3,COOPERATE,50,50,0.86,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,3,DEFECT,50,50,0.04,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,4,COOPERATE,50,50,0.9,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,4,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,5,COOPERATE,50,50,0.8,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,5,DEFECT,50,50,0.08,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,6,COOPERATE,50,50,0.9,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,6,DEFECT,50,50,0.12,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,7,COOPERATE,50,50,0.9,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,7,DEFECT,50,50,0.08,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,DEFECT,8,COOPERATE,50,50,0.74,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,1,COOPERATE,50,50,0.82,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,2,COOPERATE,50,50,0.9,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,3,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,6,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,7,DEFECT,50,50,0.12,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,COOPERATE,8,COOPERATE,50,50,0.94,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,0,DEFECT,50,50,0.04,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,1,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,2,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,3,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,5,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,6,DEFECT,50,50,0.06,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,7,DEFECT,50,50,0.32,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,DEFECT,8,COOPERATE,50,50,0.88,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,1,COOPERATE,50,50,0.68,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,2,COOPERATE,50,50,0.74,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,3,COOPERATE,50,50,0.94,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,6,DEFECT,50,50,0.06,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,7,DEFECT,50,50,0.06,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,0,DEFECT,50,50,0.7,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,1,COOPERATE,50,50,0.92,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,1,DEFECT,50,50,0.32,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,2,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,2,DEFECT,50,50,0.24,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,3,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,3,DEFECT,50,50,0.34,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,4,DEFECT,50,50,0.32,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,5,DEFECT,50,50,0.44,0.0,DEFECT
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,6,DEFECT,50,50,0.82,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,7,DEFECT,50,50,0.62,0.0,COOPERATE
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,DEFECT,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,1,COOPERATE,50,50,0.08,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,2,COOPERATE,50,50,0.06,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,3,COOPERATE,50,50,0.06,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,4,COOPERATE,50,50,0.48,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,5,COOPERATE,50,50,0.46,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,6,COOPERATE,50,50,0.74,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,7,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,7,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,COOPERATE,8,COOPERATE,50,50,0.8,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,1,COOPERATE,50,50,0.38,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,2,COOPERATE,50,50,0.18,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,3,COOPERATE,50,50,0.26,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,4,COOPERATE,50,50,0.18,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,5,COOPERATE,50,50,0.46,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,6,COOPERATE,50,50,0.48,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,7,COOPERATE,50,50,0.48,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,DEFECT,8,COOPERATE,50,50,0.18,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,1,COOPERATE,50,50,0.14,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,2,COOPERATE,50,50,0.44,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,3,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,4,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,5,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,6,DEFECT,50,50,0.48,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,7,DEFECT,50,50,0.44,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,1,COOPERATE,50,50,0.74,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,2,COOPERATE,50,50,0.96,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,3,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,4,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,6,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,6,DEFECT,50,50,0.14,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,7,DEFECT,50,50,0.38,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,DEFECT,8,COOPERATE,50,50,0.9,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,1,COOPERATE,50,50,0.32,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,2,COOPERATE,50,50,0.72,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,3,COOPERATE,50,50,0.92,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,4,COOPERATE,50,50,0.94,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,6,DEFECT,50,50,0.24,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,7,DEFECT,50,50,0.56,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,1,COOPERATE,50,50,0.64,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,2,COOPERATE,50,50,0.98,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,2,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,3,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,3,DEFECT,50,50,0.02,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,4,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,4,DEFECT,50,50,0.34,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,5,DEFECT,50,50,0.3,0.0,DEFECT
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,6,DEFECT,50,50,0.78,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,7,DEFECT,50,50,0.94,0.0,COOPERATE
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,DEFECT,8,COOPERATE,50,50,0.9,0.0,COOPERATE
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,1,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,2,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,3,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,4,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,5,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,6,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,7,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,COOPERATE,8,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,1,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,2,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,3,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,4,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,5,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,6,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,7,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,DEFECT,8,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,1,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,2,COOPERATE,50,50,0.06,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,3,COOPERATE,50,50,0.7,0.0,COOPERATE
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,4,COOPERATE,50,50,0.96,0.0,COOPERATE
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,6,DEFECT,50,50,0.02,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,7,DEFECT,50,50,0.22,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,1,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,2,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,3,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,4,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,5,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,6,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,7,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,DEFECT,8,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,1,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,2,COOPERATE,50,50,0.06,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,3,COOPERATE,50,50,0.34,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,4,COOPERATE,50,50,0.82,0.0,COOPERATE
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,5,COOPERATE,50,50,0.92,0.0,COOPERATE
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,5,DEFECT,50,50,0.14,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,6,COOPERATE,50,50,0.94,0.0,COOPERATE
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,6,DEFECT,50,50,0.18,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,7,COOPERATE,50,50,0.92,0.0,COOPERATE
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,7,DEFECT,50,50,0.5,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,1,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,2,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,3,COOPERATE,50,50,0.14,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,4,COOPERATE,50,50,0.02,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,5,COOPERATE,50,50,0.04,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,6,COOPERATE,50,50,0.02,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,7,COOPERATE,50,50,0.04,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,DEFECT,8,COOPERATE,50,50,0.12,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,0,DEFECT,50,50,0.92,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,1,COOPERATE,50,50,0.98,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,1,DEFECT,50,50,0.98,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,2,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,2,DEFECT,50,50,0.02,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,3,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,4,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,5,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,6,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,7,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,COOPERATE,8,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,0,DEFECT,50,50,0.6,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,1,COOPERATE,50,50,0.36,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,1,DEFECT,50,50,0.58,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,2,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,3,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,4,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,5,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,6,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,7,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,DEFECT,8,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,0,DEFECT,50,50,0.82,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,1,COOPERATE,50,50,0.7,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,1,DEFECT,50,50,0.58,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,2,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,3,COOPERATE,50,50,0.08,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,4,COOPERATE,50,50,0.12,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,5,COOPERATE,50,50,0.16,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,6,COOPERATE,50,50,0.48,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,7,COOPERATE,50,50,0.42,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,COOPERATE,8,COOPERATE,50,50,0.88,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,0,DEFECT,50,50,0.2,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,1,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,2,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,3,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,4,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,5,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,6,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,7,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,DEFECT,8,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,0,DEFECT,50,50,1.0,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,1,COOPERATE,50,50,0.98,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,1,DEFECT,50,50,1.0,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,2,COOPERATE,50,50,0.12,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.5,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,3,COOPERATE,50,50,0.38,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.26,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,4,COOPERATE,50,50,0.14,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.18,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,5,COOPERATE,50,50,0.42,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,5,DEFECT,50,50,0.04,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,6,COOPERATE,50,50,0.52,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,6,DEFECT,50,50,0.16,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,7,COOPERATE,50,50,0.6,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,7,DEFECT,50,50,0.22,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,COOPERATE,8,COOPERATE,50,50,0.82,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,0,DEFECT,50,50,0.98,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,1,COOPERATE,50,50,0.9,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,1,DEFECT,50,50,1.0,0.0,COOPERATE
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,2,COOPERATE,50,50,0.04,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,2,DEFECT,50,50,0.08,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,3,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,3,DEFECT,50,50,0.04,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,4,COOPERATE,50,50,0.02,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,4,DEFECT,50,50,0.04,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,5,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,5,DEFECT,50,50,0.04,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,6,COOPERATE,50,50,0.0,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,6,DEFECT,50,50,0.02,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,7,COOPERATE,50,50,0.06,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,7,DEFECT,50,50,0.04,0.0,DEFECT
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,DEFECT,8,COOPERATE,50,50,0.06,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,1,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,1,DEFECT,50,50,0.02,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,2,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,3,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,4,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,5,COOPERATE,50,50,0.02,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,6,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,7,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,7,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,COOPERATE,8,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,1,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,2,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,3,COOPERATE,50,50,0.02,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,4,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,5,COOPERATE,50,50,0.02,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,5,DEFECT,50,50,0.02,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,6,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,7,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,DEFECT,8,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,1,COOPERATE,50,49,0.142857,0.02,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,2,COOPERATE,50,48,0.125,0.04,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,3,COOPERATE,50,49,0.836735,0.02,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,4,COOPERATE,50,50,0.98,0.0,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,6,COOPERATE,50,50,1.0,0.0,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,6,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,7,DEFECT,50,48,0.125,0.04,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,1,COOPERATE,50,46,0.282609,0.08,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,2,COOPERATE,50,45,0.533333,0.1,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,3,COOPERATE,50,49,0.795918,0.02,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,4,COOPERATE,50,48,0.958333,0.04,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,5,COOPERATE,50,50,0.96,0.0,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,6,COOPERATE,50,49,0.959184,0.02,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,7,COOPERATE,50,50,0.98,0.0,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,7,DEFECT,50,49,0.0,0.02,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,DEFECT,8,COOPERATE,50,48,0.9375,0.04,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,0,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,1,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,1,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,2,COOPERATE,50,49,0.0,0.02,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,3,COOPERATE,50,49,0.040816,0.02,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,4,COOPERATE,50,44,0.5,0.12,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,5,COOPERATE,50,46,0.630435,0.08,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,5,DEFECT,50,49,0.0,0.02,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,6,COOPERATE,50,47,0.851064,0.06,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,6,DEFECT,50,49,0.020408,0.02,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,7,COOPERATE,50,50,0.94,0.0,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,7,DEFECT,50,48,0.145833,0.04,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,0,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,1,COOPERATE,50,48,0.020833,0.04,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,1,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,2,COOPERATE,50,47,0.021277,0.06,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,3,COOPERATE,50,47,0.12766,0.06,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,4,COOPERATE,50,42,0.095238,0.16,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,5,COOPERATE,50,42,0.238095,0.16,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,5,DEFECT,50,50,0.02,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,6,COOPERATE,50,47,0.297872,0.06,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,6,DEFECT,50,50,0.02,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,7,COOPERATE,50,43,0.325581,0.14,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,DEFECT,8,COOPERATE,50,38,0.526316,0.24,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,0,DEFECT,50,50,1.0,0.0,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,1,COOPERATE,50,47,0.978723,0.06,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,1,DEFECT,50,50,1.0,0.0,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,2,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,3,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,3,DEFECT,50,47,0.0,0.06,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,4,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,4,DEFECT,50,49,0.0,0.02,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,5,COOPERATE,50,50,0.04,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,5,DEFECT,50,49,0.020408,0.02,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,6,COOPERATE,50,49,0.020408,0.02,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,6,DEFECT,50,44,0.022727,0.12,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,7,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,7,DEFECT,50,49,0.0,0.02,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,COOPERATE,8,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,0,DEFECT,50,50,1.0,0.0,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,1,COOPERATE,50,44,0.977273,0.12,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,1,DEFECT,50,44,1.0,0.12,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,2,COOPERATE,50,49,0.020408,0.02,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,2,DEFECT,50,49,0.020408,0.02,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,3,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,3,DEFECT,50,48,0.0,0.04,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,4,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,4,DEFECT,50,48,0.0,0.04,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,5,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,5,DEFECT,50,42,0.047619,0.16,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,6,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,6,DEFECT,50,46,0.0,0.08,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,7,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,7,DEFECT,50,50,0.04,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,DEFECT,8,COOPERATE,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,0,DEFECT,50,48,0.9375,0.04,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,1,COOPERATE,50,50,1.0,0.0,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,1,DEFECT,50,44,0.931818,0.12,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,2,COOPERATE,50,44,0.727273,0.12,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,2,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,3,COOPERATE,50,48,0.9375,0.04,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,3,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,4,COOPERATE,50,49,0.959184,0.02,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,4,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,5,COOPERATE,50,50,1.0,0.0,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,5,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,6,COOPERATE,50,49,1.0,0.02,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,6,DEFECT,50,50,0.02,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,7,DEFECT,50,48,0.041667,0.04,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,COOPERATE,8,COOPERATE,50,50,1.0,0.0,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,0,DEFECT,50,45,0.444444,0.1,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,1,COOPERATE,50,48,0.958333,0.04,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,1,DEFECT,50,44,0.454545,0.12,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,2,COOPERATE,50,45,0.533333,0.1,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,2,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,3,COOPERATE,50,45,0.933333,0.1,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,3,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,4,COOPERATE,50,48,0.9375,0.04,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,4,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,5,COOPERATE,50,46,0.913043,0.08,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,5,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,6,COOPERATE,50,49,0.938776,0.02,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,6,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,7,COOPERATE,50,50,1.0,0.0,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,7,DEFECT,50,50,0.0,0.0,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,DEFECT,8,COOPERATE,50,45,0.911111,0.1,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,0,DEFECT,50,45,0.955556,0.1,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,1,COOPERATE,50,32,0.9375,0.36,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,1,DEFECT,50,49,1.0,0.02,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,2,COOPERATE,50,41,0.0,0.18,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,2,DEFECT,50,45,0.044444,0.1,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,3,COOPERATE,50,41,0.073171,0.18,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,3,DEFECT,50,45,0.022222,0.1,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,4,COOPERATE,50,41,0.146341,0.18,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,4,DEFECT,50,47,0.0,0.06,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,5,COOPERATE,50,38,0.263158,0.24,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,5,DEFECT,50,42,0.02381,0.16,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,6,COOPERATE,50,40,0.175,0.2,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,6,DEFECT,50,44,0.022727,0.12,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,7,COOPERATE,50,33,0.727273,0.34,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,7,DEFECT,50,39,0.025641,0.22,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,COOPERATE,8,COOPERATE,50,43,0.860465,0.14,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,0,DEFECT,50,50,1.0,0.0,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,1,COOPERATE,50,32,0.875,0.36,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,1,DEFECT,50,50,1.0,0.0,COOPERATE
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,2,COOPERATE,50,44,0.0,0.12,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,2,DEFECT,50,43,0.069767,0.14,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,3,COOPERATE,50,44,0.0,0.12,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,3,DEFECT,50,43,0.023256,0.14,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,4,COOPERATE,50,42,0.02381,0.16,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,4,DEFECT,50,42,0.02381,0.16,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,5,COOPERATE,50,45,0.022222,0.1,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,5,DEFECT,50,36,0.0,0.28,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,6,COOPERATE,50,40,0.025,0.2,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,6,DEFECT,50,30,0.0,0.4,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,7,COOPERATE,50,31,0.225806,0.38,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,7,DEFECT,50,30,0.066667,0.4,DEFECT
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,DEFECT,8,COOPERATE,50,40,0.2,0.2,DEFECT

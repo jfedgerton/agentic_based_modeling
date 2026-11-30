@@ -3,9 +3,12 @@ derived/*
 !derived/prompt_text.csv
 # Fresh-draw checks need API calls, so their outputs are tracked
 !derived/caching/
+# SPD robustness checks also need API calls, so their outputs are tracked
+!derived/robustness/
 tables/*
 !tables/si_prompt_text.tex
 !tables/si_caching_resample.tex
+!tables/si_spd_robustness.tex
 logs/
 __pycache__/
 .Rhistory

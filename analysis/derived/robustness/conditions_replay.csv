@@ -1,0 +1,54 @@
+folder,model,model_id,variant,temperature,arm,runs,tail_cooperation,tail_min,tail_max,tail_clustering,tail_mean_payoff,random_benchmark,modal_cooperation,modal_min,modal_max,situations,draws_per_situation,unreadable_share,unseen_decisions,served_models
+,Classic,classic,baseline,,classic,5,0.0,0.0,0.0,0.0,8.0,0.0,,,,,,,,
+,Classic,classic,nowak_may,,classic,5,0.31746,0.27845,0.33355,0.66326,3.551637,0.315749,,,,,,,,
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,calculator,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.038125,0.0,deepseek-flash
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,reasoner,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.02875,0.0,deepseek-flash
+deepseek_baseline,DeepSeek,deepseek-v4-flash,baseline,0.0,roleplayer,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.07875,0.0,deepseek-flash
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,calculator,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.035625,0.0,deepseek-flash
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,reasoner,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.029375,0.0,deepseek-flash
+deepseek_baseline_t1,DeepSeek,deepseek-v4-flash,baseline,1.0,roleplayer,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.08375,0.0,deepseek-flash
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,calculator,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.039375,0.0,deepseek-flash
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,reasoner,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.01625,0.0,deepseek-flash
+deepseek_goal,DeepSeek,deepseek-v4-flash,goal,0.0,roleplayer,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.061875,0.0,deepseek-flash
+deepseek_label_swap,DeepSeek,deepseek-v4-flash,label_swap,0.0,calculator,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.04125,0.0,deepseek-flash
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,reasoner,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.03125,0.0,deepseek-flash
+deepseek_no_beliefs,DeepSeek,deepseek-v4-flash,no_beliefs,0.0,roleplayer,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.12375,0.0,deepseek-flash
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,calculator,20,0.398822,0.39115,0.40845,0.634044,4.45401,0.397316,0.5,0.5,0.5,32.0,50.0,0.10875,0.0,deepseek-flash
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,reasoner,20,0.371147,0.3603,0.38115,0.550098,4.4407,0.369571,0.41549,0.4062,0.421,32.0,50.0,0.046875,0.0,deepseek-flash
+deepseek_nowak_may,DeepSeek,deepseek-v4-flash,nowak_may,0.0,roleplayer,20,0.383385,0.37495,0.39195,0.57155,4.55026,0.38184,0.3798,0.3774,0.38245,32.0,50.0,0.196875,0.0,deepseek-flash
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,calculator,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.039375,0.0,deepseek-flash
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,reasoner,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.024375,0.0,deepseek-flash
+deepseek_rationale_first,DeepSeek,deepseek-v4-flash,rationale_first,0.0,roleplayer,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.08125,0.0,deepseek-flash
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,calculator,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.0,0.0,google/gemini-3.1-flash-lite
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,reasoner,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.0,0.0,google/gemini-3.1-flash-lite
+gemini_baseline,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,baseline,1.0,roleplayer,20,0.016768,0.0151,0.0182,0.015497,8.399825,0.014303,0.0,0.0,0.0,32.0,50.0,0.0,0.0,google/gemini-3.1-flash-lite
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,calculator,20,0.060993,0.0597,0.0621,0.075958,0.92969,0.058639,0.0,0.0,0.0,32.0,50.0,0.0,0.0,google/gemini-3.1-flash-lite
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,reasoner,20,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,32.0,50.0,0.0,0.0,google/gemini-3.1-flash-lite
+gemini_nowak_may,Gemini 3.1 Flash-Lite,google/gemini-3.1-flash-lite,nowak_may,1.0,roleplayer,20,0.089538,0.08725,0.09125,0.130911,1.329907,0.087256,0.0,0.0,0.0,32.0,50.0,0.0,0.0,google/gemini-3.1-flash-lite
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,calculator,20,0.03121,0.0294,0.03265,0.031403,8.739015,0.028782,0.0,0.0,0.0,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,reasoner,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+gpt_baseline,GPT,gpt-5.4-mini-2026-03-17,baseline,1.0,roleplayer,20,0.15602,0.15115,0.15925,0.190598,11.49808,0.153905,0.0,0.0,0.0,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,calculator,20,0.090845,0.08835,0.093,0.108815,10.096285,0.088566,0.0,0.0,0.0,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,reasoner,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+gpt_goal,GPT,gpt-5.4-mini-2026-03-17,goal,1.0,roleplayer,20,0.08655,0.0849,0.0884,0.112208,9.993965,0.084261,0.0,0.0,0.0,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+gpt_label_swap,GPT,gpt-5.4-mini-2026-03-17,label_swap,1.0,calculator,20,0.207702,0.20405,0.21255,0.212097,12.629165,0.205717,0.0,0.0,0.0,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,reasoner,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+gpt_no_beliefs,GPT,gpt-5.4-mini-2026-03-17,no_beliefs,1.0,roleplayer,20,0.154472,0.1499,0.15815,0.23253,11.41631,0.152353,0.0,0.0,0.0,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,calculator,20,0.2677,0.2609,0.27425,0.433419,3.413108,0.265865,0.35156,0.3437,0.3587,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,reasoner,20,0.032488,0.0312,0.03395,0.032989,0.505159,0.030063,0.60765,0.0655,1.0,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+gpt_nowak_may,GPT,gpt-5.4-mini-2026-03-17,nowak_may,1.0,roleplayer,20,0.269282,0.26385,0.2732,0.282731,3.728362,0.267451,0.35034,0.34205,0.35795,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,calculator,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,reasoner,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+gpt_rationale_first,GPT,gpt-5.4-mini-2026-03-17,rationale_first,1.0,roleplayer,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.0,0.0,gpt-5.4-mini-2026-03-17
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,calculator,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.0,0.0,anthropic/claude-haiku-5.5
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,reasoner,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.0,0.0,anthropic/claude-haiku-5.5
+haiku_baseline,Claude Haiku 5.5,anthropic/claude-haiku-5.5,baseline,1.0,roleplayer,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.0,0.0,anthropic/claude-haiku-5.5
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,calculator,20,0.303438,0.2977,0.3067,0.311754,3.573767,0.301692,0.5,0.5,0.5,32.0,50.0,0.0,0.0,anthropic/claude-haiku-5.5
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,reasoner,20,0.138622,0.1355,0.144,0.023328,2.166658,0.136464,0.0225,0.0175,0.0275,32.0,50.0,0.0,0.0,anthropic/claude-haiku-5.5
+haiku_nowak_may,Claude Haiku 5.5,anthropic/claude-haiku-5.5,nowak_may,1.0,roleplayer,20,0.35996,0.3504,0.3676,0.395745,4.690179,0.358356,0.3798,0.3774,0.38245,32.0,50.0,0.0,0.0,anthropic/claude-haiku-5.5
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,calculator,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.0,0.0,qwen/qwen3.8-27b
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,reasoner,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.01375,0.0,qwen/qwen3.8-27b
+qwen_baseline,Qwen3.8 27B,qwen/qwen3.8-27b,baseline,1.0,roleplayer,20,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,32.0,50.0,0.040625,0.0,qwen/qwen3.8-27b
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,calculator,20,0.5,0.5,0.5,0.5,4.5,0.498747,0.5,0.5,0.5,32.0,50.0,0.02875,0.0,qwen/qwen3.8-27b
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,reasoner,20,0.251742,0.24825,0.2554,0.247195,3.523506,0.249867,0.123,0.115,0.1275,32.0,50.0,0.034375,0.0,qwen/qwen3.8-27b
+qwen_nowak_may,Qwen3.8 27B,qwen/qwen3.8-27b,nowak_may,1.0,roleplayer,20,0.376068,0.36775,0.3861,0.567864,4.458988,0.374504,0.3673,0.36485,0.3701,32.0,50.0,0.183125,0.0,qwen/qwen3.8-27b

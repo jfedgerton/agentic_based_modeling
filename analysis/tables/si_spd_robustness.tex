@@ -1,0 +1,182 @@
+\begin{table}[H]
+\centering
+\caption{\textbf{SPD under alternative prompts, payoffs and models.} For every condition we queried each of the 32 possible situations per framing (own last action, number of cooperating neighbors, best neighbor's action) 50 times without a cache and replayed the 20 by 20 grid for 100 steps. \emph{Fresh draws} draws every decision from its situation's fresh cooperation rate (seeds 42--46, four runs per seed, range across runs in brackets, 20 runs per model row and five per rule-based row). \emph{Modal} uses each situation's most common answer (five seeds, an exact tie counts as defection). Cooperation is the mean share of cooperators in steps 51--100. \emph{Unreadable} is the share of draws with no readable action, which are excluded. Nowak--May rows use payoffs $R=1$, $T=1.85$, $S=P=0$, one game against oneself, and 10\% initial defectors. All other rows use the main-text payoffs and 50\% initial cooperators. Rule-based rows are the classic imitate-best rule on the same five seeds. GPT ran at the provider default, because its API accepts no temperature setting. DeepSeek ran at temperature 0 unless noted. Models served were GPT (\texttt{gpt-5.4-mini-2026-03-17}); DeepSeek (\texttt{deepseek-flash}). Three further models are in table~\ref{tab:spd-conditions-b}. Values are in \texttt{analysis/derived/robustness/conditions\_replay.csv}.}
+\label{tab:spd-conditions}
+\scriptsize
+\begin{tabular}{lllrrr}
+\hline
+ & & & \multicolumn{2}{c}{Cooperation, steps 51--100} & \\
+Model & Condition & Framing & Fresh draws & Modal & Unreadable \\
+\hline
+Rule-based & Baseline & & 0.000 [0.000, 0.000] & & \\
+ & Nowak--May & & 0.317 [0.278, 0.334] & & \\
+GPT & Baseline & Calculator & 0.031 [0.029, 0.033] & 0.000 & 0.000 \\
+ &  & Reasoner & 0.000 [0.000, 0.000] & 0.000 & 0.000 \\
+ &  & Role-player & 0.156 [0.151, 0.159] & 0.000 & 0.000 \\
+ & Rationale first & Calculator & 0.000 [0.000, 0.000] & 0.000 & 0.000 \\
+ &  & Reasoner & 0.000 [0.000, 0.000] & 0.000 & 0.000 \\
+ &  & Role-player & 0.000 [0.000, 0.000] & 0.000 & 0.000 \\
+ & Labels swapped & Calculator & 0.208 [0.204, 0.213] & 0.000 & 0.000 \\
+ & Goal flipped & Calculator & 0.091 [0.088, 0.093] & 0.000 & 0.000 \\
+ &  & Reasoner & 0.000 [0.000, 0.000] & 0.000 & 0.000 \\
+ &  & Role-player & 0.087 [0.085, 0.088] & 0.000 & 0.000 \\
+ & No beliefs & Reasoner & 0.000 [0.000, 0.000] & 0.000 & 0.000 \\
+ &  & Role-player & 0.154 [0.150, 0.158] & 0.000 & 0.000 \\
+ & Nowak--May & Calculator & 0.268 [0.261, 0.274] & 0.352 & 0.000 \\
+ &  & Reasoner & 0.032 [0.031, 0.034] & 0.608 & 0.000 \\
+ &  & Role-player & 0.269 [0.264, 0.273] & 0.350 & 0.000 \\
+DeepSeek & Baseline & Calculator & 0.000 [0.000, 0.000] & 0.000 & 0.038 \\
+ &  & Reasoner & 0.000 [0.000, 0.000] & 0.000 & 0.029 \\
+ &  & Role-player & 0.000 [0.000, 0.000] & 0.000 & 0.079 \\
+ & Baseline, temperature 1 & Calculator & 0.000 [0.000, 0.000] & 0.000 & 0.036 \\
+ &  & Reasoner & 0.000 [0.000, 0.000] & 0.000 & 0.029 \\
+ &  & Role-player & 0.000 [0.000, 0.000] & 0.000 & 0.084 \\
+ & Rationale first & Calculator & 0.000 [0.000, 0.000] & 0.000 & 0.039 \\
+ &  & Reasoner & 0.000 [0.000, 0.000] & 0.000 & 0.024 \\
+ &  & Role-player & 0.000 [0.000, 0.000] & 0.000 & 0.081 \\
+ & Labels swapped & Calculator & 0.000 [0.000, 0.000] & 0.000 & 0.041 \\
+ & Goal flipped & Calculator & 0.000 [0.000, 0.000] & 0.000 & 0.039 \\
+ &  & Reasoner & 0.000 [0.000, 0.000] & 0.000 & 0.016 \\
+ &  & Role-player & 0.000 [0.000, 0.000] & 0.000 & 0.062 \\
+ & No beliefs & Reasoner & 0.000 [0.000, 0.000] & 0.000 & 0.031 \\
+ &  & Role-player & 0.000 [0.000, 0.000] & 0.000 & 0.124 \\
+ & Nowak--May & Calculator & 0.399 [0.391, 0.408] & 0.500 & 0.109 \\
+ &  & Reasoner & 0.371 [0.360, 0.381] & 0.415 & 0.047 \\
+ &  & Role-player & 0.383 [0.375, 0.392] & 0.380 & 0.197 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{SPD under alternative prompts, payoffs and models, continued.} Three further models queried through OpenRouter, with the definitions of table~\ref{tab:spd-conditions}. These models were requested at temperature 1, and OpenRouter drops the setting for a model that does not accept it, so temperature 1 is the request and not a confirmed setting. Models served were Claude Haiku 5.5 (\texttt{anthropic/claude-haiku-5.5}); Gemini 3.1 Flash-Lite (\texttt{google/gemini-3.1-flash-lite}); Qwen3.8 27B (\texttt{qwen/qwen3.8-27b}). Values are in \texttt{analysis/derived/robustness/conditions\_replay.csv}.}
+\label{tab:spd-conditions-b}
+\scriptsize
+\begin{tabular}{lllrrr}
+\hline
+ & & & \multicolumn{2}{c}{Cooperation, steps 51--100} & \\
+Model & Condition & Framing & Fresh draws & Modal & Unreadable \\
+\hline
+Claude Haiku 5.5 & Baseline & Calculator & 0.000 [0.000, 0.000] & 0.000 & 0.000 \\
+ &  & Reasoner & 0.000 [0.000, 0.000] & 0.000 & 0.000 \\
+ &  & Role-player & 0.000 [0.000, 0.000] & 0.000 & 0.000 \\
+ & Nowak--May & Calculator & 0.303 [0.298, 0.307] & 0.500 & 0.000 \\
+ &  & Reasoner & 0.139 [0.136, 0.144] & 0.022 & 0.000 \\
+ &  & Role-player & 0.360 [0.350, 0.368] & 0.380 & 0.000 \\
+Gemini 3.1 Flash-Lite & Baseline & Calculator & 0.000 [0.000, 0.000] & 0.000 & 0.000 \\
+ &  & Reasoner & 0.000 [0.000, 0.000] & 0.000 & 0.000 \\
+ &  & Role-player & 0.017 [0.015, 0.018] & 0.000 & 0.000 \\
+ & Nowak--May & Calculator & 0.061 [0.060, 0.062] & 0.000 & 0.000 \\
+ &  & Reasoner & 0.000 [0.000, 0.000] & 0.000 & 0.000 \\
+ &  & Role-player & 0.090 [0.087, 0.091] & 0.000 & 0.000 \\
+Qwen3.8 27B & Baseline & Calculator & 0.000 [0.000, 0.000] & 0.000 & 0.000 \\
+ &  & Reasoner & 0.000 [0.000, 0.000] & 0.000 & 0.014 \\
+ &  & Role-player & 0.000 [0.000, 0.000] & 0.000 & 0.041 \\
+ & Nowak--May & Calculator & 0.500 [0.500, 0.500] & 0.500 & 0.029 \\
+ &  & Reasoner & 0.252 [0.248, 0.255] & 0.123 & 0.034 \\
+ &  & Role-player & 0.376 [0.368, 0.386] & 0.367 & 0.183 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Choice probabilities from fresh draws and from the cached runs.} Probability of cooperating by own last action and the best-scoring neighbor's last action. \emph{Fresh} re-queries every archived situation without the cache (100 per situation for GPT and 10 per situation for DeepSeek) and averages the situations in a cell, weighted by how many archived decisions each situation accounts for over steps 1--100, because the archive stores no count by step. GPT draws came from \texttt{gpt-5.4-mini-2026-03-17} at the provider default temperature. DeepSeek draws came from \texttt{deepseek-flash} at temperature 0. The provider now serves it under the archived model name \texttt{deepseek-v4-flash}, so the DeepSeek fresh draws are not from the model version behind the cached runs. \emph{Cached} is the share of cooperating decisions in steps 51--100 of the archived runs, where each situation always received the same stored answer. A dash marks a cell that did not occur in steps 51--100. Unreadable draws are excluded. The lower panel replays the grid with every decision drawn from these fresh rates (20 runs per model and framing, range in brackets) and tests the GPT minus DeepSeek difference in mean cooperation with a two-sample permutation test (10{,}000 permutations, seed 123). The runs vary only through replay noise around fixed rate tables. The test does not carry the sampling error of the rates or the change in the served DeepSeek model, so it is not a test of the two models' underlying propensities. Values are in \texttt{analysis/derived/robustness/probs\_by\_cell.csv} and \texttt{perm\_test.csv}.}
+\label{tab:spd-probs}
+\small
+\begin{tabular}{llllrrrr}
+\hline
+ & & Own last & Best neighbor's & & & \multicolumn{2}{c}{Cached, steps 51--100} \\
+Model & Framing & action & action & Situations & Fresh & Cooperation & Decisions \\
+\hline
+GPT & Calculator & Cooperate & Cooperate & 6 & 0.895 & 0.661 & 9{,}040 \\
+ &  & Cooperate & Defect & 8 & 0.015 & 0.068 & 23{,}512 \\
+ &  & Defect & Cooperate & 5 & 0.720 & 1.000 & 1{,}628 \\
+ &  & Defect & Defect & 7 & 0.070 & 0.353 & 65{,}801 \\
+ & Reasoner & Cooperate & Cooperate & 2 & 0.960 & -- & -- \\
+ &  & Cooperate & Defect & 8 & 0.013 & -- & -- \\
+ &  & Defect & Cooperate & 2 & 0.940 & -- & -- \\
+ &  & Defect & Defect & 8 & 0.000 & 0.000 & 100{,}000 \\
+ & Role-player & Cooperate & Cooperate & 6 & 1.000 & 1.000 & 1{,}036 \\
+ &  & Cooperate & Defect & 8 & 0.005 & 0.000 & 38{,}336 \\
+ &  & Defect & Cooperate & 6 & 1.000 & 1.000 & 472 \\
+ &  & Defect & Defect & 8 & 0.207 & 0.629 & 60{,}156 \\
+DeepSeek & Calculator & Cooperate & Cooperate & 2 & 0.381 & -- & -- \\
+ &  & Cooperate & Defect & 8 & 0.000 & -- & -- \\
+ &  & Defect & Cooperate & 1 & 0.000 & -- & -- \\
+ &  & Defect & Defect & 8 & 0.000 & 0.000 & 100{,}000 \\
+ & Reasoner & Cooperate & Cooperate & 2 & 1.000 & -- & -- \\
+ &  & Cooperate & Defect & 8 & 0.000 & -- & -- \\
+ &  & Defect & Cooperate & 2 & 0.583 & -- & -- \\
+ &  & Defect & Defect & 8 & 0.000 & 0.000 & 100{,}000 \\
+ & Role-player & Cooperate & Cooperate & 2 & 0.950 & -- & -- \\
+ &  & Cooperate & Defect & 8 & 0.000 & -- & -- \\
+ &  & Defect & Cooperate & 2 & 0.250 & -- & -- \\
+ &  & Defect & Defect & 8 & 0.000 & 0.000 & 100{,}000 \\
+\hline
+\end{tabular}
+
+\vspace{0.5em}
+\begin{tabular}{lrrrr}
+\hline
+ & \multicolumn{2}{c}{Fresh-draw cooperation, steps 51--100} & & Permutation \\
+Framing & GPT & DeepSeek & Difference & $p$ \\
+\hline
+Calculator & 0.083 [0.081, 0.086] & 0.000 [0.000, 0.000] & 0.083 & 0.0001 \\
+Reasoner & 0.000 [0.000, 0.000] & 0.000 [0.000, 0.000] & 0.000 & 1.0000 \\
+Role-player & 0.178 [0.174, 0.182] & 0.000 [0.000, 0.000] & 0.178 & 0.0001 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Rationales that endorse the action not taken, with the rationale written after or before the action.} In the baseline prompt the response format asks for the action and then a short rationale. \emph{Rationale first} reverses that order and changes nothing else. A pattern-based extractor reads which action each rationale endorses. It agreed with the hand codes on 29 of 30 archived rationale texts, which were also used to write the patterns, so this is an in-sample figure. The hand-coded texts are 12 calculator and 18 role-player texts, 26 of them written with a cooperating action. Only 2 of them endorse the action not taken, so the extractor's accuracy on contradictions rests on that many cases. None is from the reasoner framing, so the extractor is unchecked on reasoner rationales. \emph{Contradicts} is the share of readable draws whose rationale endorses the other action. \emph{Unclear} is the share with no extractable preference. $N$ is the number of readable draws. Values are in \texttt{analysis/derived/robustness/rationale\_contradictions.csv}.}
+\label{tab:spd-rationales}
+\small
+\begin{tabular}{llrrrrrr}
+\hline
+ & & \multicolumn{3}{c}{Baseline} & \multicolumn{3}{c}{Rationale first} \\
+Model & Framing & $N$ & Contradicts & Unclear & $N$ & Contradicts & Unclear \\
+\hline
+GPT & Calculator & 1600 & 0.033 & 0.048 & 1600 & 0.001 & 0.058 \\
+ & Reasoner & 1600 & 0.002 & 0.212 & 1600 & 0.007 & 0.193 \\
+ & Role-player & 1600 & 0.003 & 0.178 & 1600 & 0.004 & 0.196 \\
+DeepSeek & Calculator & 1539 & 0.003 & 0.177 & 1537 & 0.000 & 0.187 \\
+ & Reasoner & 1554 & 0.001 & 0.353 & 1561 & 0.003 & 0.345 \\
+ & Role-player & 1474 & 0.000 & 0.288 & 1470 & 0.005 & 0.301 \\
+DeepSeek, temperature 1 & Calculator & 1543 & 0.001 & 0.178 & -- & -- & -- \\
+ & Reasoner & 1553 & 0.001 & 0.336 & -- & -- & -- \\
+ & Role-player & 1466 & 0.007 & 0.282 & -- & -- & -- \\
+Claude Haiku 5.5 & Calculator & 1600 & 0.000 & 0.242 & -- & -- & -- \\
+ & Reasoner & 1600 & 0.000 & 0.512 & -- & -- & -- \\
+ & Role-player & 1600 & 0.008 & 0.346 & -- & -- & -- \\
+Gemini 3.1 Flash-Lite & Calculator & 1600 & 0.009 & 0.384 & -- & -- & -- \\
+ & Reasoner & 1600 & 0.001 & 0.527 & -- & -- & -- \\
+ & Role-player & 1600 & 0.001 & 0.728 & -- & -- & -- \\
+Qwen3.8 27B & Calculator & 1600 & 0.000 & 0.031 & -- & -- & -- \\
+ & Reasoner & 1578 & 0.008 & 0.454 & -- & -- & -- \\
+ & Role-player & 1535 & 0.001 & 0.294 & -- & -- & -- \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Agreement between the hand codes and the rule-based codebook.} One author coded every item of the validation samples blind to the rule labels (452 items). T1 is the option an EMCV calculator rationale says is better. T2 is two features of quiet EMCV decisions, also crossed into the four reason categories. T3 is the reason category of each distinct SPD rationale. T4 is the reason for overstating strength in the crisis game. \emph{Agreement} is the share of items with the same code and $\kappa$ is Cohen's $\kappa$. The \emph{unweighted} columns count every item once and use the rule labels of the codebook as deposited. The \emph{main text} columns repeat the figures reported in the main text, which weight each item by the number of decisions its stratum represents and use the rule labels in force when the items were coded. The rules for T1, T2 and T4 were revised after the coding. The rules for T3 were not, so the T3 difference comes from the weights alone. The unweighted figures for T1, T2 and T4 are therefore in-sample checks of the revised rules, not independent validations. A dash marks a figure the main text does not report. The hand codes are in \texttt{analysis/python/validation/hand\_codes.csv}. Values are in \texttt{analysis/derived/robustness/coding\_agreement.csv}.}
+\label{tab:coding-agreement}
+\small
+\begin{tabular}{llrrrrrr}
+\hline
+ & & & \multicolumn{3}{c}{Unweighted} & \multicolumn{2}{c}{Main text} \\
+Task & Judgment & Items & Agree & Agreement & $\kappa$ & Agreement & $\kappa$ \\
+\hline
+T1 & Option said to be better (A, B, none) & 209 & 160 & 0.766 & 0.59 & 0.984 & 0.97 \\
+T2 & Category (two features crossed) & 119 & 117 & 0.983 & 0.95 & 0.950 & 0.04 \\
+ & Cites arrest risk (0, 1) & 119 & 118 & 0.992 & 0.97 & 0.978 & -- \\
+ & Cites no fellow protesters (0, 1) & 119 & 118 & 0.992 & 0.80 & 0.972 & -- \\
+T3 & PD category & 21 & 16 & 0.762 & 0.70 & 0.993 & 0.99 \\
+T4 & Crisis-game reason (R1 to R6) & 103 & 103 & 1.000 & 1.00 & 0.861 & 0.72 \\
+\hline
+\end{tabular}
+\end{table}

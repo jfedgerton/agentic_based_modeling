@@ -735,12 +735,17 @@ def variant_tex(variant, model, temperature):
 
 
 def table_conditions(path):
+    # Two floats, because all 19 conditions do not fit one page. Table (a) holds the rule-based rows, GPT and
+    # DeepSeek. Table (a, continued) holds the models queried through OpenRouter.
     c = pd.read_csv(path)
     order = {m: i for i, m in enumerate(MODEL_ORDER)}
     c["mo"] = c.model.map(order).fillna(len(order))
     c["vo"] = c.variant.map({v: i for i, v in enumerate(VARIANTS)})
     c["ao"] = c.arm.map({a: i for i, a in enumerate(["classic"] + ARMS)})
     c = c.sort_values(["mo", "model", "vo", "temperature", "ao"])
+    first = c[c.model.isin(["Classic", "GPT", "DeepSeek"])]
+    second = c[~c.model.isin(["Classic", "GPT", "DeepSeek"])]
+    assert len(first) + len(second) == len(c)
     llm = c[c.model != "Classic"]
     omitted = ""
     nr_path = os.path.join(OUT, "conditions_no_readable.csv")
@@ -752,9 +757,30 @@ def table_conditions(path):
             omitted = ("Left out because at least one situation had no readable draw, "
                        + "; ".join(left) + " (situations in \\texttt{conditions\\_no\\_readable.csv}). ")
     draws = sorted(llm.draws_per_situation.astype(int).unique())
-    served = "; ".join(f"{tex(m)} (" + ", ".join(r"\texttt{" + tex(i) + "}" for i in
-                                                 sorted(set(", ".join(g.served_models).split(", ")))) + ")"
-                       for m, g in llm.groupby("model", sort=False))
+
+    def served_text(rows):
+        return "; ".join(f"{tex(m)} (" + ", ".join(r"\texttt{" + tex(i) + "}" for i in
+                                                     sorted(set(", ".join(g.served_models).split(", ")))) + ")"
+                         for m, g in rows[rows.model != "Classic"].groupby("model", sort=False))
+
+    def body(rows):
+        out, last = [], (None, None)
+        for r in rows.itertuples():
+            v = variant_tex(r.variant, r.model, r.temperature)
+            m_cell = tex(r.model) if r.model != last[0] else ""
+            v_cell = v if (r.model, v) != last else ""
+            last = (r.model, v)
+            if r.model == "Classic":
+                out.append(f"{'Rule-based' if m_cell else ''} & {v_cell} & & {r.tail_cooperation:.3f} [{r.tail_min:.3f}, "
+                           f"{r.tail_max:.3f}] & & \\\\")
+            else:
+                out.append(f"{m_cell} & {v_cell} & {FRAMING[r.arm]} & {r.tail_cooperation:.3f} [{r.tail_min:.3f}, "
+                           f"{r.tail_max:.3f}] & {r.modal_cooperation:.3f} & {r.unreadable_share:.3f} \\\\")
+        return out
+
+    head = [r"\begin{tabular}{lllrrr}", r"\hline",
+            r" & & & \multicolumn{2}{c}{Cooperation, steps 51--100} & \\",
+            r"Model & Condition & Framing & Fresh draws & Modal & Unreadable \\", r"\hline"]
     lines = [r"\begin{table}[H]", r"\centering",
              r"\caption{\textbf{SPD under alternative prompts, payoffs and models.} "
              r"For every condition we queried each of the 32 possible situations per framing (own last action, "
@@ -769,27 +795,20 @@ def table_conditions(path):
              r"game against oneself, and 10\% initial defectors. All other rows use the main-text payoffs and 50\% "
              r"initial cooperators. Rule-based rows are the classic imitate-best rule on the same five seeds. "
              r"GPT ran at the provider default, because its API accepts no temperature setting. DeepSeek ran at "
-             r"temperature 0 unless noted. The other models were requested at temperature 1 through OpenRouter, "
-             r"which drops the setting for a model that does not accept it, so temperature 1 is the request and "
-             r"not a confirmed setting for those rows. Models served were " + served + r". " + omitted +
+             r"temperature 0 unless noted. Models served were " + served_text(first) + r". "
+             r"Three further models are in table~\ref{tab:spd-conditions-b}. " + omitted +
              r"Values are in \texttt{analysis/derived/robustness/conditions\_replay.csv}.}",
-             r"\label{tab:spd-conditions}", r"\scriptsize",
-             r"\begin{tabular}{lllrrr}", r"\hline",
-             r" & & & \multicolumn{2}{c}{Cooperation, steps 51--100} & \\",
-             r"Model & Condition & Framing & Fresh draws & Modal & Unreadable \\", r"\hline"]
-    last = (None, None)
-    for r in c.itertuples():
-        v = variant_tex(r.variant, r.model, r.temperature)
-        m_cell = tex(r.model) if r.model != last[0] else ""
-        v_cell = v if (r.model, v) != last else ""
-        last = (r.model, v)
-        if r.model == "Classic":
-            lines.append(f"{'Rule-based' if m_cell else ''} & {v_cell} & & {r.tail_cooperation:.3f} [{r.tail_min:.3f}, "
-                         f"{r.tail_max:.3f}] & & \\\\")
-        else:
-            lines.append(f"{m_cell} & {v_cell} & {FRAMING[r.arm]} & {r.tail_cooperation:.3f} [{r.tail_min:.3f}, "
-                         f"{r.tail_max:.3f}] & {r.modal_cooperation:.3f} & {r.unreadable_share:.3f} \\\\")
-    return lines + [r"\hline", r"\end{tabular}", r"\end{table}", ""]
+             r"\label{tab:spd-conditions}", r"\scriptsize"] + head + body(first) + [r"\hline", r"\end{tabular}", r"\end{table}", ""]
+    if len(second):
+        lines += [r"\begin{table}[H]", r"\centering",
+                  r"\caption{\textbf{SPD under alternative prompts, payoffs and models, continued.} "
+                  r"Three further models queried through OpenRouter, with the definitions of "
+                  r"table~\ref{tab:spd-conditions}. These models were requested at temperature 1, and OpenRouter "
+                  r"drops the setting for a model that does not accept it, so temperature 1 is the request and not a "
+                  r"confirmed setting. Models served were " + served_text(second) + r". "
+                  r"Values are in \texttt{analysis/derived/robustness/conditions\_replay.csv}.}",
+                  r"\label{tab:spd-conditions-b}", r"\scriptsize"] + head + body(second) + [r"\hline", r"\end{tabular}", r"\end{table}", ""]
+    return lines
 
 
 def table_probs(path):
@@ -952,7 +971,7 @@ def part_tables():
     assert text.count("{") == text.count("}"), "unbalanced braces in si_spd_robustness.tex"
     assert text.count(r"\begin{") == text.count(r"\end{")
     for cap in re.findall(r"\\caption\{.*", text):
-        assert ":" not in re.sub(r"\\texttt\{[^}]*\}", "", cap), f"colon in a caption. {cap[:80]}"
+        assert ":" not in re.sub(r"\\(texttt|ref)\{[^}]*\}", "", cap), f"colon in a caption. {cap[:80]}"
     os.makedirs(TABLES, exist_ok=True)
     with open(os.path.join(TABLES, "si_spd_robustness.tex"), "w") as f:
         f.write(text)

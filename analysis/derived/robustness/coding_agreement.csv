@@ -1,0 +1,7 @@
+task,judgment,items,agree,raw_agreement,kappa,hand_categories,rule_categories,manuscript_agreement_weighted,manuscript_kappa_weighted
+T1,"option said to be better (A, B, none)",209,160,0.76555,0.591927,3,3,0.984,0.97
+T2,category (two features crossed),119,117,0.983193,0.949025,3,3,0.95,0.04
+T2,"cites arrest risk (0, 1)",119,118,0.991597,0.971619,2,2,0.978,
+T2,"cites no fellow protesters (0, 1)",119,118,0.991597,0.795883,2,2,0.972,
+T3,PD category,21,16,0.761905,0.695652,5,5,0.993,0.99
+T4,crisis-game reason (R1 to R6),103,103,1.0,1.0,6,6,0.861,0.72
