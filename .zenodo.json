@@ -1,0 +1,35 @@
+{
+  "title": "Replication code for: Language model choice is a hidden assumption in agent-based simulations",
+  "upload_type": "software",
+  "description": "Simulation code, prompts and analysis scripts for the spatial prisoner's dilemma, Epstein's civil violence model and an unpublished crisis-bargaining game played by rule-based agents and by LLM agents (GPT-5.4-mini, DeepSeek-V4-Flash).",
+  "creators": [
+    {
+      "name": "Luo, Jing",
+      "affiliation": "The Ohio State University"
+    },
+    {
+      "name": "Wippell, Jack",
+      "affiliation": "The Ohio State University"
+    },
+    {
+      "name": "van Beek, Maël",
+      "affiliation": "University of Georgia"
+    },
+    {
+      "name": "Uzonyi, Gary",
+      "affiliation": "University of Strathclyde"
+    },
+    {
+      "name": "Edgerton, Jared F.",
+      "affiliation": "Pennsylvania State University"
+    }
+  ],
+  "keywords": [
+    "agent-based models",
+    "large language models",
+    "prisoner's dilemma",
+    "civil violence",
+    "crisis bargaining"
+  ],
+  "license": "MIT"
+}
