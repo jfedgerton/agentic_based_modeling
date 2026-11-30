@@ -80,7 +80,9 @@ class OpenAIProvider(LLMProvider):
         model = kwargs.pop("model", "gpt-5.4-mini")
         super().__init__(model=model, **kwargs)
         from openai import OpenAI
-        self.client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
+        # max_retries 10 (client default 2): long sequential runs keep only in-memory logs until the end,
+        # so a transient API error must not end the run. Retries change no prompts or decisions.
+        self.client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"), max_retries=10)
 
     def _is_new_api_model(self) -> bool:
         return self.model.startswith(self._NEW_API_PREFIXES)
