@@ -42,7 +42,9 @@ _SIGNAL_SURFACE_LABELS: dict[str, tuple[str, ...]] = {
 
 # Surface signal (LLM output) → canonical (STRONG / MODERATE / WEAK).
 _SIGNAL_SURFACE_TO_CANONICAL: dict[str, dict[str, str]] = {
-    "calculator": {"S1": STRONG, "S2": MODERATE, "S3": WEAK},
+    # The calculator prompt defines S1 as low and S3 as high (ic_prompts.py), so S1 is WEAK and S3 STRONG.
+    # Archived runs before Nov 30, 2026 stored the reverse.
+    "calculator": {"S1": WEAK, "S2": MODERATE, "S3": STRONG},
     "reasoner": {STRONG: STRONG, MODERATE: MODERATE, WEAK: WEAK},
     "roleplayer": {STRONG: STRONG, MODERATE: MODERATE, WEAK: WEAK},
 }

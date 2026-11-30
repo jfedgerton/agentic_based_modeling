@@ -116,3 +116,21 @@ class TestDyadPanel:
         assert row["responder_x"] == 3 and row["responder_y"] == 4
         assert row["demand"] == 0.5 and row["war"] is False
         assert "proposer_pos" not in row
+
+
+class TestCalculatorSignalLabels:
+    """The calculator prompt defines S1 as low and S3 as high capability; the canonical labels must agree."""
+
+    def test_prompt_defines_s1_low_s3_high(self):
+        from src.prompts.ic_prompts import IC_CALCULATOR_SIGNAL_PROMPT
+        assert "S1 (low value_a)" in IC_CALCULATOR_SIGNAL_PROMPT
+        assert "S3 (high value_a)" in IC_CALCULATOR_SIGNAL_PROMPT
+
+    def test_surface_to_canonical_matches_prompt(self):
+        from src.agents.llm_interstate_conflict import (
+            _SIGNAL_SURFACE_TO_CANONICAL, _SIGNAL_CANONICAL_TO_SURFACE, STRONG, MODERATE, WEAK)
+        calc = _SIGNAL_SURFACE_TO_CANONICAL["calculator"]
+        assert calc == {"S1": WEAK, "S2": MODERATE, "S3": STRONG}
+        # a label an agent chooses comes back to it unchanged
+        for surf, can in calc.items():
+            assert _SIGNAL_CANONICAL_TO_SURFACE["calculator"][can] == surf
