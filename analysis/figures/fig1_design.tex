@@ -1,117 +1,98 @@
-% Fig. 1 design schematic (proposal). Standalone so it compiles to its own PDF for Science.
 \documentclass[border=4pt]{standalone}
 \usepackage[T1]{fontenc}
-\usepackage{helvet}
+\usepackage{helvet,amsmath}
 \renewcommand{\familydefault}{\sfdefault}
 \usepackage{tikz}
-\usetikzlibrary{positioning, fit, calc, arrows.meta, backgrounds}
-
-% Paper palette: GPT #0072B2, DeepSeek #D55E00, rule-based grey
+\usetikzlibrary{positioning,fit,calc,arrows.meta,backgrounds}
 \definecolor{gpt}{HTML}{0072B2}
 \definecolor{ds}{HTML}{D55E00}
 \definecolor{rule}{HTML}{6E6E6E}
+% Okabe-Ito color-blind-friendly anchors with light tints
+\definecolor{pdtitle}{HTML}{0072B2}
+\definecolor{cvtitle}{HTML}{009E73}
+\definecolor{ictitle}{HTML}{CC79A7}
+\definecolor{pdcolor}{HTML}{D9EAF5}
+\definecolor{cvcolor}{HTML}{D9EFE7}
+\definecolor{iccolor}{HTML}{F0DFEB}
+\definecolor{navy}{HTML}{404040}
+\definecolor{benchmark}{HTML}{FFFFFF}
+\definecolor{llmheader}{HTML}{FFFFFF}
+\definecolor{frameheader}{HTML}{FFFFFF}
+\definecolor{panel}{HTML}{FAFAFA}
+\definecolor{outline}{HTML}{A5A5A5}
 \definecolor{coop}{HTML}{5A5A5A}
 \definecolor{defect}{HTML}{E3E3E3}
-\definecolor{act}{HTML}{8B1A1A}
-\definecolor{panel}{HTML}{F6F6F6}
-
+\definecolor{act}{HTML}{333333}
 \begin{document}
-\begin{tikzpicture}[line width=0.6pt,
-  font=\footnotesize,
-  box/.style={draw=black!35, rounded corners=2pt, fill=white, inner sep=4pt, align=left, execute at begin node={\hyphenpenalty=10000\relax}},
-  head/.style={font=\small\bfseries, anchor=west},
-  tag/.style={font=\scriptsize\itshape, text=black!60, anchor=north west},
-  arr/.style={-{Stealth[length=5pt]}, line width=0.6pt, black!55},
-  snip/.style={font=\scriptsize\ttfamily, text=black!75, align=left, text width=4.6cm},
-]
-
-% =============== Panel A: games ===============
-% Layout grid (cm): A x 0--6.0, B x 6.8--10.8, C x 11.6--17.0; boxes 2.15 tall, 0.2 gap (tops -0.4, -2.75, -5.1)
-\newcommand{\gamebox}[5]{% #1 name, #2 top y, #3 title, #4 tag, #5 body
-  \node[box, minimum width=6.0cm, minimum height=2.15cm, anchor=north west] (#1) at (0,#2) {};
-  \node[anchor=north west, font=\footnotesize\bfseries] at ($(#1.north west)+(0.1,-0.08)$) {#3};
-  \node[tag] at ($(#1.north west)+(0.1,-0.45)$) {#4};
-  \node[anchor=north west, font=\scriptsize, align=left, text=black!70, text width=3.9cm] at ($(#1.north west)+(0.1,-0.88)$) {#5};
-}
-\node[head] at (0, 0) {A\quad Games (payoffs and mechanics fixed)};
-\gamebox{pd}{-0.4}{Spatial prisoner's dilemma}{Validation\,|\,Nowak \& May (1992)}{$20\times20$ lattice, 8 neighbors\\Cooperate or defect each round\\T=5, R=3, P=1, S=0}
-\gamebox{cv}{-2.75}{Civil violence (Epstein Model I)}{Validation\,|\,Epstein (2002)}{$40\times40$ torus, citizens and police\\Stay quiet or become active\\Legitimacy 0.82, vision 7}
-\gamebox{ic}{-5.1}{Crisis bargaining (new)}{New task\,|\,unpublished}{Signal strength to 8 neighbors\\Demand, or accept a share\\War if demand $>$ threshold}
-
-% mini graphics, right side of each game box (x 4.3--5.75)
-\begin{scope}[shift={(4.3,-0.75)}]
-  \foreach \x/\y/\c in {0/0/coop,1/0/coop,2/0/defect,3/0/defect,
-                        0/1/coop,1/1/coop,2/1/coop,3/1/defect,
-                        0/2/defect,1/2/coop,2/2/defect,3/2/defect,
-                        0/3/defect,1/3/defect,2/3/defect,3/3/coop}
-    \fill[\c, draw=white, line width=0.6pt] (0.30*\x, -0.30*\y) rectangle ++(0.30,-0.30);
+\begin{tikzpicture}[line width=.6pt,font=\footnotesize,
+box/.style={draw=black!28,rounded corners=0pt,fill=white,line width=.35pt,inner sep=0pt,outer sep=0pt},
+body/.style={font=\scriptsize,anchor=north west,align=left,inner sep=0pt},
+tag/.style={font=\scriptsize\itshape,text=black!70,anchor=north west,inner sep=0pt},
+arr/.style={-{Stealth[length=5pt]},line width=.55pt,navy},
+connector/.style={navy,line width=.55pt},
+gametag/.style={rounded corners=0pt,minimum width=.82cm,minimum height=.36cm,font=\scriptsize\bfseries,inner sep=1pt,align=center},
+separator/.style={draw=black!15,line width=.4pt}]
+\def\Ax{0}\def\Aw{6.25}\def\Bx{6.95}\def\Bw{4.60}\def\Cx{12.25}\def\Cw{6.15}\def\H{2.25}
+\newcommand{\panelhead}[3]{\node[anchor=west,font=\small\bfseries,text=black,inner sep=0pt] at (#1,.52) {#3};\draw[black!85,line width=.65pt] (#1,.21)--++(#2,0);}
+\newcommand{\boxheader}[3]{\fill[#2] ($(#1.north west)+(.015,-.015)$) rectangle ($(#1.north east)+(-.015,-.46)$);\node[anchor=west,font=\footnotesize\bfseries,inner sep=0pt] at ($(#1.north west)+(.15,-.23)$) {#3};\draw[black!15,line width=.35pt] ($(#1.north west)+(.15,-.46)$)--($(#1.north east)+(-.15,-.46)$);}
+\panelhead{\Ax}{\Aw}{A\quad Games (payoffs and mechanics fixed)}
+\newcommand{\gamebox}[7]{\node[box,minimum width=\Aw cm,minimum height=\H cm,anchor=north west](#1) at (\Ax,#2) {};\boxheader{#1}{#3}{#4}\node[tag] at ($(#1.north west)+(.13,-.58)$){#5};\node[body,text width=4.2cm,text=black!85] at ($(#1.north west)+(.13,-1.02)$){#6};}
+\gamebox{pd}{0}{pdcolor}{Spatial prisoner's dilemma (PD)}{Validation\,|\,Nowak \& May (1992)}{$20\times20$ lattice, 8 neighbors\\[2pt] Cooperate or defect each round\\[2pt] $T=5,\ R=3,\ P=1,\ S=0$}{pdtitle}
+\gamebox{cv}{-2.45}{cvcolor}{Civil violence (CV)}{Validation\,|\,Epstein (2002)}{$40\times40$ torus, citizens and police\\[2pt] Stay quiet or become active\\[2pt] Legitimacy 0.82, vision 7}{cvtitle}
+\gamebox{ic}{-4.90}{iccolor}{Crisis bargaining (Crisis)}{Out of sample\,|\,new}{Signal strength to 8 neighbors\\[2pt] Demand, or accept a share\\[2pt] War if demand $>$ threshold}{ictitle}
+\begin{scope}[shift={(4.65,-.65)}]
+\foreach \x/\y/\c in {0/0/coop,1/0/coop,2/0/defect,3/0/defect,0/1/coop,1/1/coop,2/1/coop,3/1/defect,0/2/defect,1/2/coop,2/2/defect,3/2/defect,0/3/defect,1/3/defect,2/3/defect,3/3/coop}{\fill[\c,draw=white,line width=.5pt](.30*\x,-.30*\y) rectangle ++(.30,-.30);}
 \end{scope}
-\begin{scope}[shift={(4.3,-3.3)}]
-  \draw[black!15] (0,0) grid[step=0.30] (1.2,-1.2);
-  \foreach \x/\y in {0/0,2/0,3/1,1/2,0/3,2/3,3/3,1/0} \fill[black!45] (0.30*\x+0.15,-0.30*\y-0.15) circle (0.075);
-  \foreach \x/\y in {1/1,2/2} \fill[act] (0.30*\x+0.15,-0.30*\y-0.15) circle (0.075);
-  \foreach \x/\y in {3/0,0/2} \draw[black!80, line width=0.6pt] (0.30*\x+0.065,-0.30*\y-0.065) rectangle ++(0.17,-0.17);
+\fill[coop](4.15,-2.04) rectangle ++(.12,.12);\node[anchor=west,font=\tiny,inner sep=1pt] at (4.29,-1.98){cooperate};
+\fill[defect,draw=black!20](5.27,-2.04) rectangle ++(.12,.12);\node[anchor=west,font=\tiny,inner sep=1pt] at (5.41,-1.98){defect};
+\begin{scope}[shift={(4.65,-3.10)}]
+\draw[black!15](0,0) grid[step=.30](1.2,-1.2);
+\foreach \x/\y in {0/0,2/0,3/1,1/2,0/3,2/3,3/3,1/0}{\fill[black!45](.30*\x+.15,-.30*\y-.15) circle (.075);}
+\foreach \x/\y in {1/1,2/2}{\fill[act](.30*\x+.15,-.30*\y-.15) circle (.075);}
+\foreach \x/\y in {3/0,0/2}{\draw[black!80,line width=.6pt](.30*\x+.065,-.30*\y-.065) rectangle ++(.17,-.17);}
 \end{scope}
-\begin{scope}[shift={(5.02,-6.15)}]
-  \node[circle, fill=black!55, minimum size=6pt, inner sep=0] (c0) at (0,0) {};
-  \foreach \a in {0,45,...,315} {
-    \node[circle, fill=black!25, minimum size=5pt, inner sep=0] (n\a) at (\a:0.55) {};
-    \draw[black!40, line width=0.6pt] (c0) -- (n\a);
-  }
-\end{scope}
-\node[font=\tiny, text=black!55, anchor=north] at (4.9,-2.0) {cooperate\,/\,defect};
-\node[font=\tiny, text=black!55, anchor=north] at (4.9,-4.55) {\textcolor{act}{active}\,/\,\textcolor{black!45}{quiet}\,/\,\textcolor{black!80}{police}};
-
-% =============== Panel B: agents ===============
-\node[head] at (6.8, 0) {B\quad Agents};
-\node[box, draw=rule, line width=0.6pt, text width=3.75cm, anchor=north west] (rb) at (6.8, -0.4)
-  {\textbf{\textcolor{rule}{Rule-based}} (benchmark)\\[2pt]
-   \scriptsize Hand-coded rule from each model\\[2pt]
-   \scriptsize PD\enspace copy best of self and 8 neighbors\\
-   \scriptsize CV\enspace activate if $G-N>0.1$\\
-   \scriptsize Crisis\enspace bargaining rule};
-\node[box, fill=panel, text width=3.75cm, anchor=north west] (llm) at (6.8, -3.05)
-  {\textbf{LLM agents}\\[4pt]
-   \tikz[baseline=-0.6ex]\fill[gpt] (0,0) circle (3.2pt);\; GPT-5.4-mini\\[3pt]
-   \tikz[baseline=-0.6ex]\fill[ds] (0,0) circle (3.2pt);\; DeepSeek-V4-Flash\\[4pt]
-   \scriptsize Same state information as the rule-based agent, given as text};
-
-% games -> agents (spine at x = 6.4)
-\foreach \g in {pd,cv,ic} \draw[black!55, line width=0.6pt] (\g.east) -- (6.4, 0 |- \g.east);
-\draw[black!55, line width=0.6pt] (6.4, 0 |- pd.east) -- (6.4, 0 |- ic.east);
-\draw[arr] (6.4, 0 |- pd.east) -- (6.8, 0 |- pd.east);
-\draw[arr] (6.4, 0 |- cv.east) -- (6.8, 0 |- cv.east);
-
-% =============== Panel C: framings ===============
-\node[head] at (11.6, 0) {C\quad Prompt framings \normalfont\footnotesize(prompt excerpts)};
-% one excerpt per game, each a single line (<= 32 characters of prompt text)
-\newcommand{\pl}[2]{\makebox[0.85cm][l]{\textsf{\color{black!55}#1}}{\ttfamily\color{black!80}#2}}
-\newcommand{\fbx}[7]{% #1 name, #2 top y, #3 title, #4 gloss, #5 PD, #6 CV, #7 Crisis
-  \node[box, text width=5.0cm, minimum height=2.15cm, anchor=north west, align=left] (#1) at (11.6,#2)
-    {\textbf{#3}\enspace\scriptsize #4\\[5pt]
-     \scriptsize\pl{PD}{#5}\\[2pt]\pl{CV}{#6}\\[2pt]\pl{Crisis}{#7}};
-}
-\fbx{calc}{-0.4}{Calculator}{formal payoffs, neutral labels}
-  {choose A or B; (A, A) $\rightarrow$ (3, 3)}{If you choose A, your DISUTILITY}{choose a signal: S1, S2, or S3}
-\fbx{reas}{-2.75}{Reasoner}{verbal description of the rules}
-  {choose to COOPERATE or DEFECT}{remain QUIET or become ACTIVE}{signal STRONG, MODERATE, or WEAK}
-\fbx{role}{-5.1}{Role-player}{narrative role}
-  {\ldots{} engage in free trade}{\ldots{} join the protests}{You are the leader of a country}
-
-% llm -> framings (spine at x = 11.2)
-\draw[black!55, line width=0.6pt] (llm.east) -- (11.2, 0 |- llm.east);
-\draw[black!55, line width=0.6pt] (11.2, 0 |- calc.west) -- (11.2, 0 |- role.west);
-\foreach \f in {calc,reas,role} \draw[arr] (11.2, 0 |- \f.west) -- (\f.west);
-
-% bracket: same payoffs across framings
-\draw[black!45, line width=0.6pt] (17.05,-0.4) -- (17.2,-0.4) -- (17.2,-7.25) -- (17.05,-7.25);
-\node[rotate=-90, font=\scriptsize\itshape, text=black!55, anchor=south] at (17.25,-3.825) {same payoffs, different wording};
-
-% =============== Bottom strip: measurement ===============
-\node[draw=black!25, fill=panel, rounded corners=2pt, anchor=north west, inner sep=5pt, text width=16.9cm, align=left, font=\scriptsize] at (0,-7.55)
-  {\hyphenpenalty=10000\textbf{Outcome}\enspace steady state, mean of steps 51--100\hfill
-   \textbf{PD and CV}\enspace 5 seeds per arm (70 runs)\hfill
-   \textbf{Crisis game}\enspace 1 seed per arm, DeepSeek excluded};
-
+\fill[act](4.04,-4.43) circle (.065);\node[anchor=west,font=\tiny,inner sep=1pt] at (4.13,-4.43){active};
+\fill[black!45](4.81,-4.43) circle (.065);\node[anchor=west,font=\tiny,inner sep=1pt] at (4.90,-4.43){quiet};
+\draw[black!80](5.43,-4.49) rectangle ++(.12,.12);\node[anchor=west,font=\tiny,inner sep=1pt] at (5.57,-4.43){police};
+\begin{scope}[shift={(5.25,-6.25)}]\foreach \a in {0,45,...,315}{\draw[black!40,line width=.6pt](0,0)--(\a:.57);\fill[black!25](\a:.57) circle (.085);}\fill[black!55](0,0) circle (.11);\end{scope}
+\panelhead{\Bx}{\Bw}{B\quad Agents}
+\node[box,minimum width=\Bw cm,minimum height=3.30cm,anchor=north west](rb) at (\Bx,0){};
+\boxheader{rb}{benchmark}{\textcolor{black}{Rule-based}\normalfont\footnotesize\ (benchmark)}
+\node[body,font=\fontsize{6.5}{8}\selectfont] at ($(rb.north west)+(.15,-.60)$){Hand-coded rules, specific to each game};
+\fill[black!4]($(rb.north west)+(.15,-.98)$) rectangle ++(.90,-.36);
+\fill[black!4]($(rb.north west)+(1.13,-.98)$) rectangle ++(3.31,-.36);
+\node[font=\scriptsize\bfseries] at ($(rb.north west)+(.60,-1.16)$){Game};
+\node[font=\scriptsize\bfseries,anchor=west,inner sep=0pt] at ($(rb.north west)+(1.23,-1.16)$){Benchmark rule};
+\newcommand{\benchrow}[4]{\node[gametag,fill=#2] at ($(rb.north west)+(.60,#1)$){#3};\node[anchor=west,font=\scriptsize,text width=3.10cm,align=left,inner sep=0pt] at ($(rb.north west)+(1.23,#1)$){#4};}
+\benchrow{-1.70}{pdcolor}{PD}{Copy best of self and\\8 neighbors}
+\draw[separator]($(rb.north west)+(.15,-2.01)$)--($(rb.north east)+(-.15,-2.01)$);
+\benchrow{-2.30}{cvcolor}{CV}{Activate if $G-N>0.1$}
+\draw[separator]($(rb.north west)+(.15,-2.60)$)--($(rb.north east)+(-.15,-2.60)$);
+\benchrow{-2.92}{iccolor}{Crisis}{Bargaining rule}
+\node[box,fill=black!4,minimum width=\Bw cm,minimum height=2.60cm,anchor=north west](llm) at (\Bx,-3.55){};
+\boxheader{llm}{llmheader}{LLM agents}
+\fill[gpt] ($(llm.north west)+(.25,-.84)$) circle (.075);\node[anchor=west,font=\footnotesize,inner sep=0pt] at ($(llm.north west)+(.48,-.84)$){GPT-5.4-mini};
+\fill[ds] ($(llm.north west)+(.25,-1.24)$) circle (.075);\node[anchor=west,font=\footnotesize,inner sep=0pt] at ($(llm.north west)+(.48,-1.24)$){DeepSeek-V4-Flash};
+\draw[separator]($(llm.north west)+(.15,-1.57)$)--($(llm.north east)+(-.15,-1.57)$);
+\node[body,text width=4.20cm] at ($(llm.north west)+(.15,-1.76)$){Local game state from the simulation,\\[2pt] given as text};
+\coordinate(leftspine) at (6.60,0);
+\foreach \g in {pd,cv,ic}{\draw[connector](\g.east)--(leftspine |- \g.east);}
+\draw[connector](leftspine |- pd.east)--(leftspine |- ic.east);
+\draw[arr](leftspine |- rb.west)--(rb.west);\draw[arr](leftspine |- llm.west)--(llm.west);
+\panelhead{\Cx}{\Cw}{C\quad Prompt framings\normalfont\scriptsize\ (prompt excerpts)}
+\newcommand{\promptrow}[5]{\node[gametag,fill=#3] at ($(#1.north west)+(.60,#2)$){#4};\node[anchor=west,font=\scriptsize\ttfamily,text=black!85,text width=4.85cm,align=left,inner sep=0pt] at ($(#1.north west)+(1.16,#2)$){#5};}
+\newcommand{\framingbox}[7]{\node[box,minimum width=\Cw cm,minimum height=\H cm,anchor=north west](#1) at (\Cx,#2){};\boxheader{#1}{frameheader}{#3\normalfont\scriptsize\enspace #4}\promptrow{#1}{-.82}{pdcolor}{PD}{#5}\draw[separator]($(#1.north west)+(.15,-1.08)$)--($(#1.north east)+(-.15,-1.08)$);\promptrow{#1}{-1.35}{cvcolor}{CV}{#6}\draw[separator]($(#1.north west)+(.15,-1.61)$)--($(#1.north east)+(-.15,-1.61)$);\promptrow{#1}{-1.88}{iccolor}{Crisis}{#7}}
+\framingbox{calc}{0}{Calculator}{formal payoffs, neutral labels}{choose A or B; (A, A) $\rightarrow$ (3, 3)}{If you choose A, your DISUTILITY}{choose a signal: S1, S2, or S3}
+\framingbox{reas}{-2.45}{Reasoner}{verbal description of the rules}{choose to COOPERATE or DEFECT}{remain QUIET or become ACTIVE}{signal STRONG, MODERATE, or WEAK}
+\framingbox{role}{-4.90}{Role-player}{narrative role}{\ldots{} engage in free trade}{\ldots{} join the protests}{You are the leader of a country}
+\coordinate(rightspine) at (11.90,0);\draw[connector](llm.east)--(rightspine |- llm.east);\draw[connector](rightspine |- calc.west)--(rightspine |- role.west);\foreach \f in {calc,reas,role}{\draw[arr](rightspine |- \f.west)--(\f.west);}
+\draw[black!55,line width=.6pt](18.53,0)--(18.68,0)--(18.68,-7.15)--(18.53,-7.15);
+\node[rotate=-90,font=\scriptsize\itshape,text=black!70,anchor=south,inner sep=2pt] at (18.76,-3.575){Same payoffs, different wording};
+\node[box,draw=black!18,fill=panel,minimum width=18.40cm,minimum height=.68cm,anchor=north west](outcome) at (0,-7.45){};\draw[black!75,line width=.65pt] (outcome.north west)--(outcome.north east);
+\node[anchor=west,font=\scriptsize,inner sep=0pt] at ($(outcome.west)+(.15,0)$){\textbf{Outcome}\enspace steady state, mean of steps 51--100};
+\draw[black!25,line width=.5pt](6.05,-7.57)--(6.05,-8.01);
+\node[anchor=west,font=\scriptsize,inner sep=0pt] at (6.22,-7.79){\textbf{PD and CV}\enspace 5 seeds per arm (70 runs)};
+\draw[black!25,line width=.5pt](11.80,-7.57)--(11.80,-8.01);
+\node[anchor=west,font=\scriptsize,inner sep=0pt] at (11.97,-7.79){\textbf{Crisis game}\enspace 1 seed per arm, DeepSeek excluded};
 \end{tikzpicture}
 \end{document}
