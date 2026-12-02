@@ -30,7 +30,8 @@ Seed 123 for all randomness. Simulation seeds are 42-46, as in the archived runs
   5. agreement    hand codes (validation/hand_codes.csv) against the rule labels in the validation keys.
                   Per task, unweighted raw agreement and Cohen's kappa, next to the figures the
                   manuscript reports. The code-to-label mapping is documented above part_agreement.
-  6. tables       analysis/tables/si_spd_robustness.tex, tables (a) to (d). A table whose input CSV
+  6. tables       analysis/tables/si_spd_robustness.tex, tables (a) to (d), and analysis/tables/si_spd_situations.tex
+                  (all 32 situations, cached and fresh answers, baseline prompts). A table whose input CSV
                   is absent is skipped with a printed note.
 
 Run from the repo root:
@@ -954,6 +955,80 @@ def table_agreement(path):
     return lines + [r"\hline", r"\end{tabular}", r"\end{table}", ""]
 
 
+def table_situations():
+    """Table of all 32 prisoner's dilemma situations for GPT and DeepSeek under the baseline prompts.
+
+    One row per situation (own last action, cooperating neighbors 0-8, best-scoring neighbor's last action).
+    For each framing, the cached answer used in the archived (main-text) runs and the cooperation share in the
+    50 fresh draws. Written to its own file, analysis/tables/si_spd_situations.tex, and to
+    analysis/derived/robustness/situations_baseline.csv.
+    """
+    fresh_path = os.path.join(OUT, "conditions_by_situation.csv")
+    cached_path = os.path.join(OUT, "probs_by_situation.csv")
+    if not (os.path.exists(fresh_path) and os.path.exists(cached_path)):
+        print("NOTE. situations table skipped, conditions_by_situation.csv or probs_by_situation.csv is absent")
+        return
+    fresh = pd.read_csv(fresh_path)
+    fresh = fresh[fresh.folder.isin(["gpt_baseline", "deepseek_baseline"])].copy()
+    cached = pd.read_csv(cached_path)
+    key = ["model", "arm", "own", "coop_count", "best"]
+    assert not fresh.duplicated(key).any(), "duplicate fresh situations"
+    assert not cached.duplicated(key).any(), "duplicate cached situations"
+    sit = sorted(set(zip(fresh.own, fresh.coop_count, fresh.best)), key=lambda t: (t[0] != COOP, t[1], t[2] != COOP))
+    assert len(sit) == 32, f"expected 32 situations, found {len(sit)}"
+    for m in ["GPT", "DeepSeek"]:
+        for arm in ARMS:
+            n = len(fresh[(fresh.model == m) & (fresh.arm == arm)])
+            assert n == 32, f"{m} {arm}: {n} fresh situations, expected 32"
+    f_idx = fresh.set_index(key)
+    c_idx = cached.set_index(key)
+    rows, lines = [], []
+    abbr = {COOP: "C", DEF: "D"}
+    for m in ["GPT", "DeepSeek"]:
+        lines.append(r"\hline")
+        lines.append(r"\multicolumn{10}{l}{\textit{" + m + r"}} \\")
+        for own, k, best in sit:
+            cells = []
+            row = dict(model=m, own=own, coop_count=int(k), best=best, expected=best)
+            for arm in ARMS:
+                fr = f_idx.loc[(m, arm, own, k, best)]
+                share = fr.coop_share
+                c_act = c_idx.loc[(m, arm, own, k, best)].cached_action if (m, arm, own, k, best) in c_idx.index else None
+                row[f"{arm}_cached"] = c_act
+                row[f"{arm}_fresh"] = share
+                row[f"{arm}_draws"] = int(fr.draws)
+                row[f"{arm}_readable"] = int(fr.readable)
+                cells.append(abbr[c_act] if isinstance(c_act, str) else "--")
+                cells.append(f"{share:.2f}" if pd.notna(share) else "--")
+            rows.append(row)
+            lines.append(f"{abbr[own]} & {int(k)} & {abbr[best]} & {abbr[best]} & " + " & ".join(cells) + r" \\")
+    save(pd.DataFrame(rows), "situations_baseline.csv")
+    head = [r"\begin{footnotesize}", r"\begin{longtable}{cccc cc cc cc}",
+            r"\caption{\textbf{Every prisoner's dilemma situation, with the cached and fresh answers.} Baseline prompts. "
+            r"A situation is the agent's last action (\emph{Own}), its number of cooperating neighbors (\emph{$k$}) and "
+            r"the last action of its best-scoring neighbor (\emph{Best}); C is cooperate and D is defect. "
+            r"\emph{Expected} is the action of the classic imitate-best rule when the best-scoring neighbor outscores the "
+            r"agent; when the agent outscores all its neighbors the rule keeps the agent's own action, which the situation "
+            r"alone does not determine. \emph{Cached} is the single stored answer each situation received in the "
+            r"main-text simulations, with a dash for a situation those runs never reached. \emph{Fresh} is the share of "
+            r"cooperating answers among 50 draws without the cache, excluding unreadable draws. The DeepSeek draws come "
+            r"from the model DeepSeek now serves under the archived name.}\label{tab:spd-situations}\\",
+            r"\hline", r" & & & & \multicolumn{2}{c}{Calculator} & \multicolumn{2}{c}{Reasoner} & \multicolumn{2}{c}{Role-player} \\",
+            r"Own & $k$ & Best & Expected & Cached & Fresh & Cached & Fresh & Cached & Fresh \\",
+            r"\endfirsthead",
+            r"\hline", r"Own & $k$ & Best & Expected & Cached & Fresh & Cached & Fresh & Cached & Fresh \\", r"\endhead",
+            r"\hline", r"\endfoot"]
+    text = "\n".join(head + lines + [r"\end{longtable}", r"\end{footnotesize}", ""])
+    assert text.count("{") == text.count("}"), "unbalanced braces in si_spd_situations.tex"
+    assert text.count(r"\begin{") == text.count(r"\end{")
+    cap = re.search(r"\\caption\{.*", text).group(0)
+    assert ":" not in re.sub(r"\\(label|ref)\{[^}]*\}", "", cap), "colon in the situations caption"
+    os.makedirs(TABLES, exist_ok=True)
+    with open(os.path.join(TABLES, "si_spd_situations.tex"), "w") as f:
+        f.write(text)
+    print(f"wrote {os.path.relpath(os.path.join(TABLES, 'si_spd_situations.tex'), ROOT)}")
+
+
 def part_tables():
     lines = []
     for letter, name, fn in [("a", "conditions_replay.csv", table_conditions), ("b", "probs_by_cell.csv", table_probs),
@@ -964,6 +1039,7 @@ def part_tables():
             print(f"NOTE. table ({letter}) skipped, analysis/derived/robustness/{name} is absent")
             continue
         lines += fn(path)
+    table_situations()  # its own file, analysis/tables/si_spd_situations.tex
     if not lines:
         print("NOTE. no table inputs, si_spd_robustness.tex not written")
         return
