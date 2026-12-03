@@ -104,7 +104,7 @@ for (arm in c("classic", "calculator", "reasoner", "roleplayer")) {
 }
 write_tex(c(
   "\\begin{table}[t]", "\\centering", "\\small",
-  "\\caption{Unpublished crisis-bargaining game, one seed per arm. Behavioral outcomes are GPT only. Every DeepSeek arm exceeds the 5\\% parse-failure threshold, and failed decisions fall back to the classic rule, so DeepSeek outcomes do not reflect LLM behavior.}",
+  "\\caption{New crisis-bargaining game, one seed per arm. Behavioral outcomes are GPT only. Every DeepSeek arm exceeds the 5\\% parse-failure threshold, and failed decisions fall back to the classic rule, so DeepSeek outcomes do not reflect LLM behavior.}",
   "\\label{tab:ed-ic}", "\\footnotesize", "\\setlength{\\tabcolsep}{4pt}",
   "\\begin{tabular}{lcccccc}", "\\toprule",
   " & War & Welfare & Bluff & Bluff & \\multicolumn{2}{c}{Parse failure} \\\\",
@@ -114,7 +114,12 @@ write_tex(c(
 
 # ---- Table S3: run completeness and parse failures (moved here from the retired 11_tables.R) -----------
 # One row per batch x game x arm. Duplicate replays (see 01_run_index.R) are not counted as runs.
+# The archived GPT text-signal crisis run (made with the superseded proposer fallback rule) is not part of the paper,
+# which reports only the seed-42 GPT crisis rerun (Jared's decision, Nov 30, 2026); the DeepSeek text-signal run stays.
+ARCHIVED_GPT_IC_RUNS <- c("ic_roleplayer_seed72_57921add")
 ri_all <- read_csv(file.path(OUT_DERIVED, "run_index.csv"), show_col_types = FALSE) %>% filter(!excluded_duplicate)
+assert_that(all(ARCHIVED_GPT_IC_RUNS %in% ri_all$run_id), "Archived GPT text-signal run not found in run_index.csv")
+ri_all <- ri_all %>% filter(!run_id %in% ARCHIVED_GPT_IC_RUNS)
 s3 <- ri_all %>%
   group_by(batch, game, agent_type, provider) %>%
   summarise(n_runs = n(), n_excluded = sum(excluded), pf = mean(parse_fail_rate, na.rm = TRUE), .groups = "drop") %>%

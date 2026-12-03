@@ -20,7 +20,7 @@ FIG_W <- 5.6; FIG_H <- 5.2  # B's waffles fill the width (aligned with the B lab
 # ---- The text analysis must cover exactly the GPT crisis-game runs kept by R/01 --------------------------------------
 run_index <- read_csv(file.path(OUT_DERIVED, "run_index.csv"), show_col_types = FALSE)
 kept_gpt <- run_index %>% filter(game == "ic", batch == "one_seed", !excluded, provider == "openai") %>% pull(run_id)
-TEXT_RUNS <- c("ic_calculator_seed32_f954c956", "ic_reasoner_seed52_562ca987", "ic_roleplayer_seed62_ad69da08")
+TEXT_RUNS <- c("ic_calculator_seed42_9cec5ebb", "ic_reasoner_seed42_e5ea61e2", "ic_roleplayer_seed42_ed3d1e27")  # GPT rerun, seed 42
 assert_that(setequal(kept_gpt, TEXT_RUNS),
             "python/05_ic_signal_reasons.py RUNS no longer match the GPT crisis-game runs kept in run_index.csv")
 

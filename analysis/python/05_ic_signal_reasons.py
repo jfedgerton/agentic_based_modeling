@@ -7,8 +7,8 @@ Each kept rationale gets one reason from codebook v1, section T4 (CODEBOOK.md); 
 Honest signal level, as in the classic agent (src/agents/classic_interstate_conflict.py at v1.0-experiments):
 capability > 0.66 high, > 0.33 medium, else low. Capability is read from the agent's own prompt (2 decimals),
 the value the agent saw. Signal meaning comes from the prompt the agent answered: calculator S1/S2/S3 = low/medium/
-high value_a; reasoner and role-player WEAK/MODERATE/STRONG. (The simulation stores calculator S1 as STRONG and S3 as
-WEAK; this script never uses the stored labels.) Calls whose JSON did not parse are skipped, because the logged
+high value_a; reasoner and role-player WEAK/MODERATE/STRONG. (Before commit fa4c5a8 the simulation stored calculator S1 as
+STRONG and S3 as WEAK; this script never uses the stored labels.) Calls whose JSON did not parse are skipped, because the logged
 signal is then the classic fallback, not the model's choice.
 
 Usage: python3 05_ic_signal_reasons.py <ABM_ROOT> <out_dir>
@@ -19,9 +19,9 @@ import csv, gzip, json, os, re, sys, collections
 abm_root, out_dir = sys.argv[1], sys.argv[2]
 BASE = os.path.join(abm_root, "one_simulation", "outputs_agent_info")
 # GPT crisis-game runs kept by R/01_run_index.R (the DeepSeek runs fail the 5% parse gate); R/12 checks this list
-RUNS = {"calculator": "ic_calculator_seed32_f954c956",
-        "reasoner": "ic_reasoner_seed52_562ca987",
-        "roleplayer": "ic_roleplayer_seed62_ad69da08"}
+RUNS = {"calculator": "ic_calculator_seed42_9cec5ebb",   # GPT rerun, seed 42, commit fa4c5a8 (Nov 30-Dec 2, 2026)
+        "reasoner": "ic_reasoner_seed42_e5ea61e2",       # GPT rerun, seed 42, commit b970504
+        "roleplayer": "ic_roleplayer_seed42_ed3d1e27"}   # GPT rerun, seed 42, commit b970504
 LEVEL = {"calculator": {"S1": 0, "S2": 1, "S3": 2},
          "reasoner": {"WEAK": 0, "MODERATE": 1, "STRONG": 2},
          "roleplayer": {"WEAK": 0, "MODERATE": 1, "STRONG": 2}}

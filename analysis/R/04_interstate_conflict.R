@@ -47,9 +47,14 @@ assert_that(all(table(ic_core$run_id) == 100), "Every crisis-game run should hav
 # src/agents/llm_interstate_conflict.py). Decide prompts reverse the same mapping, so calculator agents saw the labels
 # they chose and war frequency and payoffs are unaffected. The logged bluff_rate and bluff_success_rate (a weak agent,
 # true capability < 0.5, whose stored signal is STRONG) therefore count calculator agents who signal LOW.
-# Both are recomputed here from dyads.parquet using the meaning of the broadcast signal (calculator: stored WEAK = S3 =
-# high; every other arm: stored STRONG = high). Check: with the stored labels the recomputation must reproduce the
-# logged values exactly, for every run and step.
+# Both are recomputed here from dyads.parquet using the meaning of the broadcast signal (calculator runs made before
+# commit fa4c5a8: stored WEAK = S3 = high; every other run: stored STRONG = high). Commit fa4c5a8 (Nov 30, 2026) fixed the
+# mapping (S1 -> WEAK, S3 -> STRONG), so the seed-42 GPT calculator rerun stores the labels it means and its corrected and
+# logged values must agree. Check: with the stored labels the recomputation must reproduce the logged values exactly,
+# for every run and step.
+REVERSED_CALCULATOR_LABEL_RUNS <- c("ic_calculator_seed32_f954c956",   # archived GPT calculator (superseded)
+                                    "ic_calculator_seed42_b7fc690b")   # archived DeepSeek calculator (excluded)
+FIXED_CALCULATOR_LABEL_RUNS    <- c("ic_calculator_seed42_9cec5ebb")   # GPT calculator rerun, commit fa4c5a8
 ic_runs <- run_index %>% filter(game == "ic", batch == "one_seed", !excluded)
 assert_that(setequal(ic_runs$run_id, unique(ic_core$run_id)), "Crisis-game runs in run_index and panel differ")
 bluff_fix <- list()
@@ -62,7 +67,11 @@ for (i in seq_len(nrow(ic_runs))) {
   agents <- distinct(sides, step, id, sig, cap)
   assert_that(nrow(agents) == nrow(distinct(sides, step, id)), sprintf("%s: an agent has two signals in one step", run$run_id))
   high_stored <- "STRONG"
-  high_meant  <- if (run$agent_type == "calculator") "WEAK" else "STRONG"
+  if (run$agent_type == "calculator") {
+    assert_that(run$run_id %in% c(REVERSED_CALCULATOR_LABEL_RUNS, FIXED_CALCULATOR_LABEL_RUNS),
+                sprintf("%s: calculator run not listed as made before or after the label fix (fa4c5a8)", run$run_id))
+  }
+  high_meant  <- if (run$run_id %in% REVERSED_CALCULATOR_LABEL_RUNS) "WEAK" else "STRONG"
   rate <- function(x) if (length(x) == 0) 0 else mean(x)
   per_step <- agents %>% group_by(step) %>%
     summarise(n_agents = n(),
@@ -87,8 +96,8 @@ ic_core <- ic_core %>%
   mutate(bluff_rate_logged = bluff_rate, bluff_success_rate_logged = bluff_success_rate,
          bluff_rate = bluff_fixed, bluff_success_rate = success_fixed) %>%
   select(-n_agents, -bluff_check, -bluff_fixed, -success_check, -success_fixed)
-assert_that(all(abs(ic_core$bluff_rate - ic_core$bluff_rate_logged) < 1e-9 | ic_core$agent_type == "calculator"),
-            "Bluff correction changed an arm other than the calculator")
+assert_that(all(abs(ic_core$bluff_rate - ic_core$bluff_rate_logged) < 1e-9 | ic_core$run_id %in% REVERSED_CALCULATOR_LABEL_RUNS),
+            "Bluff correction changed a run whose stored labels were already correct")
 log_msg("04", sprintf("Calculator bluff rate, steps 51-100: logged %.3f, corrected %.3f",
                       mean(ic_core$bluff_rate_logged[ic_core$agent_type == "calculator" & ic_core$step %in% STEADY_STATE_STEPS]),
                       mean(ic_core$bluff_rate[ic_core$agent_type == "calculator" & ic_core$step %in% STEADY_STATE_STEPS])))
