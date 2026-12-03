@@ -76,6 +76,10 @@ dev <- read_csv(cells_path, show_col_types = FALSE)
 REASONS <- c("Misreads own strength", "Misreads the rules", "Bluffs openly", "Deterrence or bargaining leverage",
              "Keeps past signal or payoff", "Other or unclassified")
 assert_that(all(dev$reason %in% REASONS), "Unknown reason in ic_signal_cells.csv")
+# The reason table must come from the same GPT crisis-game runs as the trajectories in panel A (python/05 writes run_id)
+assert_that("run_id" %in% names(dev), "ic_signal_cells.csv has no run_id column: rerun python/05_ic_signal_reasons.py")
+assert_that(setequal(unique(dev$run_id), kept_gpt),
+            "ic_signal_cells.csv was built from different runs than the GPT crisis-game runs kept in run_index.csv")
 chk <- dev %>% group_by(mode) %>% summarise(s = sum(share), .groups = "drop")
 assert_that(nrow(chk) == 3 && all(abs(chk$s - 1) < 1e-6), "Reason shares must sum to 1 in each of the three framings")
 PROMPT_LAB <- c(calculator = "Calculator", reasoner = "Reasoner", roleplayer = "Role-player")

@@ -1,19 +1,19 @@
-mode,reason,n,share,n_overstating,n_valid_signals
-calculator,Misreads own strength,2698,0.22312272576910355,12092,19284
-calculator,Misreads the rules,3227,0.2668706582864704,12092,19284
-calculator,Bluffs openly,0,0.0,12092,19284
-calculator,Deterrence or bargaining leverage,2309,0.19095269599735362,12092,19284
-calculator,Keeps past signal or payoff,1028,0.08501488587495865,12092,19284
-calculator,Other or unclassified,2830,0.2340390340721138,12092,19284
-reasoner,Misreads own strength,39,0.003990586309219278,9773,19847
-reasoner,Misreads the rules,4,0.0004092909035096695,9773,19847
-reasoner,Bluffs openly,218,0.02230635424127699,9773,19847
-reasoner,Deterrence or bargaining leverage,9435,0.9654149186534329,9773,19847
-reasoner,Keeps past signal or payoff,52,0.005320781745625704,9773,19847
-reasoner,Other or unclassified,25,0.0025580681469354345,9773,19847
-roleplayer,Misreads own strength,166,0.011400315912368656,14561,19625
-roleplayer,Misreads the rules,4,0.0002747064075269556,14561,19625
-roleplayer,Bluffs openly,605,0.04154934413845203,14561,19625
-roleplayer,Deterrence or bargaining leverage,13781,0.9464322505322437,14561,19625
-roleplayer,Keeps past signal or payoff,1,6.86766018817389e-05,14561,19625
-roleplayer,Other or unclassified,4,0.0002747064075269556,14561,19625
+mode,run_id,reason,n,share,n_overstating,n_valid_signals
+calculator,ic_calculator_seed42_9cec5ebb,Misreads own strength,2292,0.1872702018138737,12239,19460
+calculator,ic_calculator_seed42_9cec5ebb,Misreads the rules,2968,0.2425034725059237,12239,19460
+calculator,ic_calculator_seed42_9cec5ebb,Bluffs openly,1,8.170602173380178e-05,12239,19460
+calculator,ic_calculator_seed42_9cec5ebb,Deterrence or bargaining leverage,2834,0.23155486559359426,12239,19460
+calculator,ic_calculator_seed42_9cec5ebb,Keeps past signal or payoff,1075,0.08783397336383691,12239,19460
+calculator,ic_calculator_seed42_9cec5ebb,Other or unclassified,3069,0.25075578070103766,12239,19460
+reasoner,ic_reasoner_seed42_e5ea61e2,Misreads own strength,34,0.0035412977814810957,9601,19857
+reasoner,ic_reasoner_seed42_e5ea61e2,Misreads the rules,1,0.00010415581710238516,9601,19857
+reasoner,ic_reasoner_seed42_e5ea61e2,Bluffs openly,163,0.016977398187688782,9601,19857
+reasoner,ic_reasoner_seed42_e5ea61e2,Deterrence or bargaining leverage,9351,0.9739610457244037,9601,19857
+reasoner,ic_reasoner_seed42_e5ea61e2,Keeps past signal or payoff,28,0.0029163628788667845,9601,19857
+reasoner,ic_reasoner_seed42_e5ea61e2,Other or unclassified,24,0.002499739610457244,9601,19857
+roleplayer,ic_roleplayer_seed42_ed3d1e27,Misreads own strength,213,0.015397961396660161,13833,19681
+roleplayer,ic_roleplayer_seed42_ed3d1e27,Misreads the rules,3,0.00021687269572760788,13833,19681
+roleplayer,ic_roleplayer_seed42_ed3d1e27,Bluffs openly,599,0.04330224824694571,13833,19681
+roleplayer,ic_roleplayer_seed42_ed3d1e27,Deterrence or bargaining leverage,13004,0.9400708450806043,13833,19681
+roleplayer,ic_roleplayer_seed42_ed3d1e27,Keeps past signal or payoff,3,0.00021687269572760788,13833,19681
+roleplayer,ic_roleplayer_seed42_ed3d1e27,Other or unclassified,11,0.0007951998843345623,13833,19681

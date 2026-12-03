@@ -59,10 +59,10 @@
   },
   "llm": {
     "provider": "openai",
-    "model": "gpt-5.4-mini",
+    "model": "gpt-5.4-mini-2026-03-17",
     "temperature": 0.0,
     "max_tokens": 4096,
-    "cache_enabled": true,
+    "cache_enabled": false,
     "cache_dir": "/Users/luojing/llm_cache_local",
     "rate_limit_delay": 0.02
   },

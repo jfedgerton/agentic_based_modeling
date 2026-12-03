@@ -93,14 +93,17 @@ A run is dropped from analysis if any of these holds, and `derived/run_index.csv
 
 ## Known limits
 
-- Crisis game, calculator signal labels. The calculator prompt offers S1 (low value_a) to S3 (high), but the simulation
-  code at v1.0-experiments stores S1 as STRONG and S3 as WEAK. Prompts shown to other agents reverse the same mapping,
-  so agents saw the labels that were chosen, and war frequency and payoffs are unaffected. The logged bluff_rate and
-  bluff_success_rate are not: `R/04` recomputes both from `dyads.parquet` by signal meaning (logged 0.19, corrected
-  about 0.70 for the calculator), after checking that the same code with the stored labels reproduces every logged
-  value. Two residual effects cannot be fixed without new runs: calculator calls that fail to parse fall back to the
-  classic rule, which reads the stored labels and so treats a high signal as weak, and a fallback signal is shown to
-  neighbors on the reversed scale. Both affect only calculator calls that failed to parse (2.1% of all calculator calls; 3.6% of its signal calls in steps 51-100).
+- Crisis game, calculator signal labels (history). In the earlier GPT crisis runs (seeds 32, 52, 62), made before commit
+  fa4c5a8, the simulator stored the calculator's S1 (low value_a) as STRONG and S3 as WEAK, so their logged bluff rates
+  counted low signals. Those runs are superseded and not used in the paper. The seed-42 GPT crisis rerun
+  (`ic_calculator_seed42_9cec5ebb` at fa4c5a8; `ic_reasoner_seed42_e5ea61e2` and `ic_roleplayer_seed42_ed3d1e27` at
+  b970504) stores the labels it means: `R/04` checks that its logged and corrected bluff rates agree (0.713 for the
+  calculator) and applies the correction only to the earlier runs it lists. In the rerun, 1.6% (calculator), 0.4%
+  (reasoner) and 0.9% (role-player) of calls failed to parse. The crisis-game hand-coding validation sample was drawn
+  from the earlier runs and is kept as drawn (see `run_all.sh`).
+- Run counts. `R/01` indexes 107 run folders (89 distinct runs after duplicate replays, 6 excluded). Table S7 reports
+  88 distinct runs and 5 exclusions because it omits the earlier GPT crisis run with free-text signals
+  (`ic_roleplayer_seed72_57921add`), which the paper does not use.
 - Crisis game: one run per arm, so no seed-level uncertainty. `table_ic.tex` reports the range of per-step values
   over steps 51-100, which describes within-run fluctuation only.
 - Prisoner's dilemma GPT agents give only 25 (calculator), 1 (reasoner) and 28 (role-player) distinct rationales per

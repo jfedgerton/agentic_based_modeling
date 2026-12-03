@@ -118,8 +118,8 @@ write_tex(c(
 # which reports only the seed-42 GPT crisis rerun (Jared's decision, Nov 30, 2026); the DeepSeek text-signal run stays.
 ARCHIVED_GPT_IC_RUNS <- c("ic_roleplayer_seed72_57921add")
 ri_all <- read_csv(file.path(OUT_DERIVED, "run_index.csv"), show_col_types = FALSE) %>% filter(!excluded_duplicate)
-assert_that(all(ARCHIVED_GPT_IC_RUNS %in% ri_all$run_id), "Archived GPT text-signal run not found in run_index.csv")
-ri_all <- ri_all %>% filter(!run_id %in% ARCHIVED_GPT_IC_RUNS)
+ri_all <- ri_all %>% filter(!run_id %in% ARCHIVED_GPT_IC_RUNS)  # a no-op if the archived run is absent from the data
+assert_that(nrow(ri_all) == 88, sprintf("Table S7 should report 88 distinct runs, found %d", nrow(ri_all)))
 s3 <- ri_all %>%
   group_by(batch, game, agent_type, provider) %>%
   summarise(n_runs = n(), n_excluded = sum(excluded), pf = mean(parse_fail_rate, na.rm = TRUE), .groups = "drop") %>%

@@ -137,13 +137,13 @@ with gzip.open(os.path.join(out_dir, "ic_signal_labels.csv.gz"), "wt", newline="
     w.writeheader(); w.writerows(rows)
 with open(os.path.join(out_dir, "ic_signal_cells.csv"), "w", newline="") as f:
     w = csv.writer(f)
-    w.writerow(["mode", "reason", "n", "share", "n_overstating", "n_valid_signals"])
+    w.writerow(["mode", "run_id", "reason", "n", "share", "n_overstating", "n_valid_signals"])  # run_id lets R/12 check the source runs
     for mode in RUNS:
         c = collections.Counter(r["label"] for r in rows if r["mode"] == mode)
         tot = sum(c.values())
         assert tot == totals[mode]["overstates"]
         valid = totals[mode]["signal_calls"] - totals[mode]["parse_failure"]
         for lab in LABELS:
-            w.writerow([mode, lab, c[lab], c[lab] / tot, tot, valid])
+            w.writerow([mode, RUNS[mode], lab, c[lab], c[lab] / tot, tot, valid])
         print(f"{mode:<11} " + "  ".join(f"{lab} {100 * c[lab] / tot:.1f}%" for lab in LABELS))
 print("Wrote", os.path.join(out_dir, "ic_signal_labels.csv.gz"), "and ic_signal_cells.csv")

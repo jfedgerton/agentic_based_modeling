@@ -20,8 +20,15 @@ assert len({r["row_id"] for r in rows}) == len(rows), "row ids are not unique"
 key_path = os.path.join(out_dir, "ic_validation_key.csv")
 
 if "--rekey" in sys.argv:
+    # The hand-coded sample was drawn from the earlier GPT crisis runs (seeds 32, 52, 62). Rekeying against labels from
+    # any other runs would silently attach new decisions to old hand codes (row ids are framing|step|agent and overlap).
+    assert "archived_runs" in os.path.basename(src), (
+        "--rekey must use the labels of the runs the sample was drawn from "
+        "(data/derived_text/ic_signal_labels_archived_runs.csv.gz), not " + src)
     by_id = {r["row_id"]: r for r in rows}
     old = list(csv.DictReader(open(key_path)))
+    missing = [k["row_id"] for k in old if k["row_id"] not in by_id]
+    assert not missing, f"{len(missing)} validation items not found in {src}, e.g. {missing[:3]}"
     changed = 0
     for k in old:
         r = by_id[k["row_id"]]

@@ -1,0 +1,17 @@
+{
+  "experiment_name": "default_experiment",
+  "run_id": "ic_calculator_seed42_9cec5ebb",
+  "runtime_seconds": 159951.6098637581,
+  "total_records": 100,
+  "total_llm_interactions": 80000,
+  "total_parse_failures": 1268,
+  "llm_stats": {
+    "provider": "OpenAIProvider",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "temperature": 0.0,
+    "call_count": 80000,
+    "total_prompt_tokens": 36327266,
+    "total_completion_tokens": 26050553
+  },
+  "finalized_at": "2026-12-02T06:56:13.212244"
+}

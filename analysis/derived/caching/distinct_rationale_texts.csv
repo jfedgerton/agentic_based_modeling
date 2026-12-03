@@ -28,20 +28,20 @@ pd,roleplayer,GPT,Coordination,50,1
 pd,roleplayer,GPT,Misreads or miscalculates payoffs,13353,2
 pd,roleplayer,GPT,Reciprocity,25969,14
 ic,calculator,gpt,Bluffs openly,1,1
-ic,calculator,gpt,Deterrence or bargaining leverage,1634,1634
-ic,calculator,gpt,Keeps past signal or payoff,1308,1308
-ic,calculator,gpt,Misreads own strength,3018,3017
-ic,calculator,gpt,Misreads the rules,4068,4066
-ic,calculator,gpt,Other or unclassified,2063,2062
-ic,reasoner,gpt,Bluffs openly,271,270
-ic,reasoner,gpt,Deterrence or bargaining leverage,9319,9316
-ic,reasoner,gpt,Keeps past signal or payoff,70,70
-ic,reasoner,gpt,Misreads own strength,51,51
-ic,reasoner,gpt,Misreads the rules,21,21
-ic,reasoner,gpt,Other or unclassified,41,41
-ic,roleplayer,gpt,Bluffs openly,756,756
-ic,roleplayer,gpt,Deterrence or bargaining leverage,13545,13544
-ic,roleplayer,gpt,Keeps past signal or payoff,7,7
+ic,calculator,gpt,Deterrence or bargaining leverage,2834,2834
+ic,calculator,gpt,Keeps past signal or payoff,1075,1075
+ic,calculator,gpt,Misreads own strength,2292,2292
+ic,calculator,gpt,Misreads the rules,2968,2968
+ic,calculator,gpt,Other or unclassified,3069,3069
+ic,reasoner,gpt,Bluffs openly,163,163
+ic,reasoner,gpt,Deterrence or bargaining leverage,9351,9351
+ic,reasoner,gpt,Keeps past signal or payoff,28,28
+ic,reasoner,gpt,Misreads own strength,34,34
+ic,reasoner,gpt,Misreads the rules,1,1
+ic,reasoner,gpt,Other or unclassified,24,24
+ic,roleplayer,gpt,Bluffs openly,599,599
+ic,roleplayer,gpt,Deterrence or bargaining leverage,13004,13004
+ic,roleplayer,gpt,Keeps past signal or payoff,3,3
 ic,roleplayer,gpt,Misreads own strength,213,213
-ic,roleplayer,gpt,Misreads the rules,23,23
-ic,roleplayer,gpt,Other or unclassified,17,17
+ic,roleplayer,gpt,Misreads the rules,3,3
+ic,roleplayer,gpt,Other or unclassified,11,11

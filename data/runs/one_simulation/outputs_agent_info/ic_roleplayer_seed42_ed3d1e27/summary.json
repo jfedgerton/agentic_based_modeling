@@ -1,0 +1,17 @@
+{
+  "experiment_name": "default_experiment",
+  "run_id": "ic_roleplayer_seed42_ed3d1e27",
+  "runtime_seconds": 183409.1428580284,
+  "total_records": 100,
+  "total_llm_interactions": 80000,
+  "total_parse_failures": 720,
+  "llm_stats": {
+    "provider": "OpenAIProvider",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "temperature": 0.0,
+    "call_count": 80000,
+    "total_prompt_tokens": 53645305,
+    "total_completion_tokens": 28738265
+  },
+  "finalized_at": "2026-12-02T13:14:10.355716"
+}
